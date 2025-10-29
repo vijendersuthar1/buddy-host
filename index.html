@@ -1,0 +1,1259 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buddy Host</title>
+    <link rel="shortcut icon" href="/src/img/svg/logo.svg" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        @import url('https://fonts.cdnfonts.com/css/lufga');
+
+        .swiper-pagination-bullet {
+            width: 10px !important;
+            height: 10px !important;
+            background-color: #C8C8C8 !important;
+            opacity: 1 !important;
+
+        }
+
+        .swiper-pagination-bullet-active {
+            background-color: black !important;
+            width: 14px !important;
+            height: 14px !important;
+            transition: all 0.3s !important;
+            align-items: center !important;
+        }
+    </style>
+</head>
+
+<body class="font-[lufga]">
+    <!-- header-start -->
+    <header>
+        <nav
+            class="max-w-[1312px] w-full items-center mx-auto px-[16px] pt-[25px] max-sm:pt-[16px] flex justify-between">
+            <div class="font-[700] text-[28px] leading-[100%] text-[rgba(0,0,0,1)] max-sm:text-[20px]">
+                <a href="#">Buddy Host</a>
+            </div>
+            <div id="slider"
+                class="flex max-lg:absolute top-0 left-[-150%] max-lg:flex-col max-lg:text-[white] max-lg:bg-[black] max-lg:w-[50%] max-md:w-[100%] max-lg:h-screen max-lg:pt-[40px] max-lg:pl-[20px] duration-[1s] max-lg:items-center  ">
+                <a href="#"
+                    class="font-[500] text-[14px] leading-[100%] px-[40px] py-[14px] duration-[0.3s] hover:text-[rgba(255,255,255,1)] hover:bg-[rgba(27,170,174,1)] max-w-[125px] rounded-[28px] active:scale-[0.90] active:bg-[rgba(27,170,174,1)] active:text-[rgba(255,255,255,1)]">Home</a>
+                <a href="#"
+                    class="font-[500] text-[14px] leading-[100%] px-[40px] py-[14px] duration-[0.3s] hover:text-[rgba(255,255,255,1)] hover:bg-[rgba(27,170,174,1)]  max-w-[125px] rounded-[28px] active:scale-[0.90] active:bg-[rgba(27,170,174,1)] active:text-[rgba(255,255,255,1)">Blog</a>
+                <a href="#"
+                    class="font-[500] text-[14px] leading-[100%] px-[40px] py-[14px] duration-[0.3s] hover:text-[rgba(255,255,255,1)] hover:bg-[rgba(27,170,174,1)]  max-w-[125px] rounded-[28px] active:scale-[0.90] active:bg-[rgba(27,170,174,1)] active:text-[rgba(255,255,255,1)">Help</a>
+                <a href="#"
+                    class="font-[500] text-[14px] leading-[100%] px-[40px] py-[14px] duration-[0.3s] hover:text-[rgba(255,255,255,1)] hover:bg-[rgba(27,170,174,1)]  max-w-[125px] rounded-[28px] active:scale-[0.90] active:bg-[rgba(27,170,174,1)] active:text-[rgba(255,255,255,1)">Pricing</a>
+                <div class=" mx-auto"><button
+                        class="font-[500] text-[14px] leading-[100%] border-[1px] px-[32px] py-[14px] duration-[0.3s] hover:text-[rgba(255,255,255,1)] hover:bg-[rgba(27,170,174,1)] rounded-[28px] cursor-pointer active:scale-[0.90] active:bg-[rgba(27,170,174,1)] active:text-[rgba(255,255,255,1) active:border-[rgba(27,170,174,1)] sm:hidden  my-[20px] max-sm:max-w-[200px] w-full">Login</button>
+                    <button
+                        class="font-[500] text-[14px] leading-[100%] border-[1px] px-[22px] py-[14px] duration-[0.3s] hover:text-[rgba(255,255,255,1)] hover:bg-[rgba(27,170,174,1)] rounded-[28px] cursor-pointer active:scale-[0.90] active:bg-[rgba(27,170,174,1)] active:text-[rgba(255,255,255,1) active:border-[rgba(27,170,174,1)] sm:hidden max-sm:max-w-[200px] w-full">Sign
+                        up for free</button>
+                </div>
+                <svg xmlns="http://www.w3.org/2000/svg" id="cross"
+                    class="max-w-[40px] w-full hover:fill-[rgba(27,170,174,1)] active:fill-[rgba(27,170,174,1)] fill-[white] max-w-[40px] w-full absolute top-[4%] right-[5%] duration-[0.3s] cursor-pointer lg:hidden"
+                    viewBox="0 0 640 640">
+                    <path
+                        d="M183.1 137.4C170.6 124.9 150.3 124.9 137.8 137.4C125.3 149.9 125.3 170.2 137.8 182.7L275.2 320L137.9 457.4C125.4 469.9 125.4 490.2 137.9 502.7C150.4 515.2 170.7 515.2 183.2 502.7L320.5 365.3L457.9 502.6C470.4 515.1 490.7 515.1 503.2 502.6C515.7 490.1 515.7 469.8 503.2 457.3L365.8 320L503.1 182.6C515.6 170.1 515.6 149.8 503.1 137.3C490.6 124.8 470.3 124.8 457.8 137.3L320.5 274.7L183.1 137.4z" />
+                </svg>
+            </div>
+            <div class="flex gap-[10px]">
+                <button
+                    class="font-[500] text-[14px] leading-[100%] border-[1px] px-[32px] py-[14px] duration-[0.3s] hover:text-[rgba(255,255,255,1)] hover:bg-[rgba(27,170,174,1)] rounded-[28px] cursor-pointer active:scale-[0.90] active:bg-[rgba(27,170,174,1)] active:text-[rgba(255,255,255,1) active:border-[rgba(27,170,174,1)] max-sm:hidden ">Login</button>
+                <button
+                    class="font-[500] text-[14px] leading-[100%] border-[1px] px-[22px] py-[14px] duration-[0.3s] hover:text-[rgba(255,255,255,1)] hover:bg-[rgba(27,170,174,1)] rounded-[28px] cursor-pointer active:scale-[0.90] active:bg-[rgba(27,170,174,1)] active:text-[rgba(255,255,255,1) active:border-[rgba(27,170,174,1)] max-sm:hidden">Sign
+                    up for free</button>
+                <svg xmlns="http://www.w3.org/2000/svg" id="menu-btn"
+                    class="max-w-[40px] w-full hover:fill-[rgba(27,170,174,1)] duration-[0.3s] cursor-pointer lg:hidden active:fill-[rgba(27,170,174,1)]"
+                    viewBox="0 0 640 640">
+                    <path
+                        d="M96 160C96 142.3 110.3 128 128 128L512 128C529.7 128 544 142.3 544 160C544 177.7 529.7 192 512 192L128 192C110.3 192 96 177.7 96 160zM96 320C96 302.3 110.3 288 128 288L512 288C529.7 288 544 302.3 544 320C544 337.7 529.7 352 512 352L128 352C110.3 352 96 337.7 96 320zM544 480C544 497.7 529.7 512 512 512L128 512C110.3 512 96 497.7 96 480C96 462.3 110.3 448 128 448L512 448C529.7 448 544 462.3 544 480z" />
+                </svg>
+            </div>
+        </nav>
+    </header>
+    <!-- header-end -->
+    <!-- main-start -->
+    <main>
+        <!-- hero-section -->
+        <section class="max-w-[772px] w-full mx-auto mt-[60px] px-[16px] ">
+            <h1 class="font-[700] text-[30px] leading-[40px] text-center mb-[20px] max-sm:text-[20px]">The simplest way
+                to host & <br>
+                share your web
+                project</h1>
+            <div class="rounded-[30px] py-[20px] px-[20px] shadow-[0px_0px_25px_0px_rgba(0,0,0,0.08)]">
+                <div
+                    class="border-[1px] border-[rgba(224,224,224,1)] max-w-[570px] w-full mx-auto rounded-[27.5px] py-[5px] pr-[5px] pl-[20px] flex justify-between max-sm:flex-col max-sm:gap-[20px] max-sm:items-center">
+                    <input type="text" placeholder="Link-name"
+                        class="text-[rgba(161,161,170,1)] outline-none max-sm:text-center">
+                    <button
+                        class="text-white bg-[rgba(29,89,145,1)] flex gap-[10px] px-[30px] py-[12px] rounded-[22.5px] active:scale-[0.90] duration-[0.3s] cursor-pointer border-[2px] hover:bg-[white] border-[rgba(29,89,145,1)] hover:text-[rgba(29,89,145,1)] max-sm:max-w-[168px] max-sm:text-[14px] ">BuddyHost
+                        <img src="/src/img/svg/arrow.svg" alt="arrow">
+                    </button>
+                </div>
+                <div class="mt-[25px] flex items-center max-w-[570px] w-full mx-auto max-sm:flex-col">
+                    <a href="#"
+                        class="border-[rgba(208,208,208,1)] px-[38px] py-[10px] border-[1px] rounded-[28px] duration-[0.3s] hover:text-[rgba(27,170,174,1)] hover:border-[rgba(27,170,174,1)]  max-sm:text-[14px] max-sm:px-[20px]">HTML</a>
+                    <div
+                        class="border-[1px] border-[rgba(208,208,208,1)] max-w-[32px] w-full max-sm:w-[2px] max-sm:h-[20px]">
+                    </div>
+                    <a href="#"
+                        class="border-[rgba(208,208,208,1)] px-[48px] py-[10px] border-[1px] rounded-[28px] duration-[0.3s] hover:text-[rgba(27,170,174,1)] hover:border-[rgba(27,170,174,1)]  max-sm:text-[14px] max-sm:px-[29px]">ZIP</a>
+                    <div
+                        class="border-[1px] border-[rgba(208,208,208,1)] max-w-[32px] w-full  max-sm:w-[2px] max-sm:h-[20px]">
+                    </div>
+                    <a href="#"
+                        class="border-[rgba(208,208,208,1)] px-[45px] py-[10px] border-[1px] rounded-[28px] duration-[0.3s] hover:text-[rgba(27,170,174,1)] hover:border-[rgba(27,170,174,1)]  max-sm:text-[14px] max-sm:px-[29px]">PDF</a>
+                    <div
+                        class="border-[1px] border-[rgba(208,208,208,1)] max-w-[32px] w-full  max-sm:w-[2px] max-sm:h-[20px]">
+                    </div>
+                    <a href="#"
+                        class="border-[rgba(208,208,208,1)] px-[23px] py-[10px] border-[1px] rounded-[28px] duration-[0.3s] hover:text-[rgba(27,170,174,1)] hover:border-[rgba(27,170,174,1)]  max-sm:text-[14px] max-sm:px-[10px]">Examples</a>
+                </div>
+                <div
+                    class="border-[2px] border-[rgba(29,89,145,1)] mt-[10px] items-center text-center bg-[rgba(239,246,255,1)] border-dotted rounded-[25px] pt-[38.95px]">
+                    <img class=" mx-auto max-sm:max-w-[160px] " src="/src/img/png/upload-group.png" alt="upload-group">
+                    <p class="mt-[17.68px]  max-sm:text-[14px] max-md:px-[10px]">Drag and drop zip or single file here
+                    </p>
+                    <div class="mt-[30px] ">
+                        <label for="file-upload"
+                            class="cursor-pointer bg-[rgba(27,170,174,1)] border-[1px] border-[rgba(27,170,174,1)] text-white hover:bg-[transparent] duration-[0.3s] rounded-[28px] font-[500] text-[14px] py-[15px] px-[85px] max-md:px-[40px] hover:text-[rgba(27,170,174,1)] max-sm:text-[14px]">
+                            Upload File
+                        </label>
+                        <input id="file-upload" type="file" class="hidden" />
+                        <p id="file-name" class="mt-[28px] mb-[15px]  max-sm:text-[14px]">or use an example</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- swipers-marquee-section -->
+        <section class="mt-[50px] max-md:mt-[30px] max-sm:mt-[20px]">
+            <marquee behavior="#" direction="ltr">
+                <div class="grid grid-cols-6 max-lg:grid-cols-5 max-md:grid-cols-3 max-sm:grid-cols-2">
+                    <div class="bg-[rgba(161,161,170,1)] max-w-[183px] h-[38px] hidden">
+                    </div>
+                    <div
+                        class="flex flex-col max-w-[210px] px-[10px] w-full max-lg:max-w-[160px] max-md:max-w-[100px] max-sm:max-w-[60px] gap-[18.5px] mt-[21.5px]">
+                        <div class="bg-[rgba(161,161,170,1)] max-w-[193px] h-[35px] max-md:h-[16px]">
+                        </div>
+                        <img class="max-w-[193px] w-full" src="/src/img/svg/veed.svg" alt="veed.io">
+                    </div>
+                    <div
+                        class="flex flex-col gap-[12px]  px-[10px] max-w-[168px] w-full  max-lg:max-w-[160px] max-md:max-w-[100px] max-sm:max-w-[60px]">
+                        <div class="bg-[rgba(161,161,170,1)] max-w-[60px] h-[60px] w-full max-md:h-[16px]"></div>
+                        <img class="max-w-[60px] w-full ml-[100px]" src="/src/img/svg/nestle.svg" alt="nestle">
+                    </div>
+                    <div
+                        class="flex flex-col gap-[21px] max-w-[202px]  px-[10px] w-full  max-lg:max-w-[160px] max-md:max-w-[100px] max-sm:max-w-[60px]">
+                        <div class="bg-[rgba(161,161,170,1)] max-w-[168px] h-[42px] w-full max-md:h-[16px]"></div>
+                        <img class="max-w-[168px] w-full ml-[34px]" src="/src/img/svg/square.svg" alt="square">
+                    </div>
+                    <div
+                        class="flex flex-col gap-[50.5px] mt-[33.5px]  px-[10px]  max-lg:max-w-[160px] max-md:max-w-[100px] max-sm:max-w-[60px]">
+                        <div class="bg-[rgba(161,161,170,1)] max-w-[183px] h-[38px] w-full max-md:h-[16px]"></div>
+                        <img class="max-w-[168px] w-full ml-[34px]" src="/src/img/svg/cog.svg" alt="cog">
+                    </div>
+                    <div
+                        class="flex flex-col gap-[18px] mt-[8.5px]  px-[10px] max-lg:max-w-[160px] max-md:max-w-[100px] max-sm:max-w-[60px]">
+                        <div class="bg-[rgba(161,161,170,1)] max-w-[193px] h-[35px] max-md:h-[16px]">
+                        </div>
+                        <img class="max-w-[193px] w-full" src="/src/img/svg/veed.svg" alt="veed.io">
+                    </div>
+                </div>
+            </marquee>
+        </section>
+        <!-- featured-on-section -->
+        <section>
+            <div class="mx-auto max-w-[1280px] px-[12px] pb-[92px] w-full items-center ">
+                <div class="flex justify-center">
+                    <button
+                        class="font-[500] text-[14px] cursor-pointer border-[1px] border-[rgba(29,89,145,1)] hover:bg-[transparent] hover:text-[rgba(29,89,145,1)] active:scale-[0.90] duration-[0.3s] active:bg-[transparent] active:border-[1px] active:text-[rgba(29,89,145,1)] active:border-[rgba(29,89,145,1)] text-white bg-[rgba(29,89,145,1)] px-[20px] py-[10px] rounded-[110px] ">How
+                        it
+                        works</button>
+                </div>
+                <h2
+                    class="font-[700] text-[44px] leading-[50px] text-center mt-[14px] max-md:text-[30px] max-sm:text-[23px]">
+                    Featured On</h2>
+                <p
+                    class="font-[400] text-[16px] leading-[22px] text-center mt-[8px] max-w-[520px] w-full mx-auto max-sm:text-[14px]">
+                    Lorem
+                    ipsum dolor sit amet, elit,
+                    sed do eiusmod tempor incididunt ut labore et dolore aliqua. Ut
+                    enim ad minim veniam</p>
+                <div class="grid grid-cols-3 max-xl:grid-cols-2 max-lg:grid-cols-1 gap-[20px] justify-center">
+                    <!-- cards-1 -->
+                    <div class="bg-[rgba(250,250,250,1)] mx-auto max-w-[413px] w-full px-[20px] ">
+                        <div class="bg-[rgba(244,244,245,1)] mt-[20px] border-[rgba(228,228,231,1)] border-[1px] rounded-[10px] flex justify-between max-sm:flex-col py-[5px]
+                            pl-[17px] pr-[5px]">
+                            <input type="text" name="link" id="link" placeholder="Link name here..."
+                                class="outline-none max-sm:text-center max-sm:mb-[10px]">
+                            <div class="max-sm:mx-auto">
+                                <button
+                                    class="text-white leading-[-2%]  bg-[rgba(29,89,145,1)] flex gap-[10px] px-[10px] py-[12px] rounded-[7px] active:scale-[0.90] duration-[0.3s] cursor-pointer border-[2px] hover:bg-[transparent] border-[rgba(29,89,145,1)] hover:text-[rgba(29,89,145,1)] max-sm:max-w-[168px] max-sm:text-[14px] ">Choose
+                                    file
+                                    <img class="max-w-[17px]" src="/src/img/svg/arrow.svg" alt="arrow">
+                                </button>
+                            </div>
+                        </div>
+                        <div
+                            class="border-[1px] border-dotted overflow-hidden rounded-[8px] mt-[20px] max-md:mt-[10px]">
+                            <div class="flex justify-center mt-[50px] max-md:mt-[20px]">
+                                <img class="max-md:max-w-[40px] w-full max-w-[60px]" src="/src/img/svg/doc.svg"
+                                    alt="document">
+                            </div>
+                            <p class="text-center max-w-[123px] w-full mx-auto mt-[12px] max-md:text-[12px]">Drag and
+                                drop file here</p>
+                            <div
+                                class="items-center flex justify-center mt-[30px] translate-y-[25px] hover:translate-y-[-7px] active:translate-y-[-7px] duration-[0.4s] max-md:mt-[20px] ">
+                                <button
+                                    class="text-white text-center max-w-[333px] w-full bg-[rgba(29,89,145,1)] px-[30px] py-[12px] rounded-[7px] active:scale-[0.90] duration-[0.3s] cursor-pointer border-[2px] hover:bg-[transparent] border-[rgba(29,89,145,1)] hover:text-[rgba(29,89,145,1)] max-sm:text-[14px] active:translate-y-[-7px] ">Upload
+                                    file
+                                </button>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-start mt-[32px] max-md:mt-[22px]">
+                            <div>
+                                <p class="font-[600] text-[24px] leading-[28px] max-md:text-[18px] ">Upload</p>
+                                <p class="max-w-[210px] w-full mt-[10px] text-[rgba(82,82,91,1)] max-md:text-[12px]">
+                                    Drag & drop an HTML,
+                                    ZIP or PDF into the
+                                    upload box</p>
+                            </div>
+                            <img class="max-md:max-w-[30px] w-full max-w-[47px]" src="/src/img/svg/no-one.svg"
+                                alt="number-one">
+                        </div>
+                        <div class=" mt-[20px]">
+                            <button
+                                class="flex gap-[3px] items-center font-[700] text-[16px] leading-[100%] text-[rgba(27,170,174,1)] cursor-pointer">Learn
+                                More <img src="/src/img/svg/arrow-btnn.svg" alt="arrow"></button>
+                        </div>
+                    </div>
+                    <!-- cards-2 -->
+                    <div class="bg-[rgba(250,250,250,1)] mx-auto max-w-[413px] w-full px-[20px] ">
+
+                        <div class="bg-[rgba(244,244,245,1)] mt-[20px] border-[rgba(228,228,231,1)] border-[1px] rounded-[10px] flex justify-between  max-sm:flex-col py-[5px]
+                            pl-[17px] pr-[5px]">
+                            <input type="text" name="file" id="file" placeholder="File name"
+                                class="outline-none max-sm:text-center max-sm:mb-[10px]">
+                            <div class="max-sm:mx-auto">
+                                <button
+                                    class="text-white leading-[-2%]  bg-[rgba(29,89,145,1)] flex gap-[10px] px-[10px] py-[12px] rounded-[7px] active:scale-[0.90] duration-[0.3s] cursor-pointer border-[2px] hover:bg-[transparent] border-[rgba(29,89,145,1)] hover:text-[rgba(29,89,145,1)] max-sm:max-w-[168px] max-sm:text-[14px] ">Choose
+                                    file
+                                    <img src="/src/img/svg/arrow.svg" alt="arrow">
+                                </button>
+                            </div>
+                        </div>
+                        <div
+                            class="border-[1px] border-dotted overflow-hidden rounded-[8px] mt-[20px]  max-md:mt-[10px]">
+                            <div
+                                class="flex justify-between max-w-[334px] mx-auto bg-[rgba(244,244,245,1)] border-[rgba(228,228,231,1)] border-[1px] mt-[20px] px-[17px] py-[17px] rounded-[10px] ">
+                                <p>Demo 1</p>
+                                <a href="#"><img src="/src/img/svg/cross.svg" alt="cross"></a>
+                            </div>
+                            <div class="items-center gap-[14px] flex justify-center mt-[30px] max-sm:mt-[12px] ">
+                                <button
+                                    class="text-white mt-[90px] text-center max-w-[160px] w-full bg-[rgba(29,89,145,1)] px-[30px] py-[12px] rounded-[7px] active:scale-[0.90] duration-[0.3s] cursor-pointer border-[2px] hover:bg-[transparent] border-[rgba(29,89,145,1)] hover:text-[rgba(29,89,145,1)] max-sm:text-[14px] active:translate-y-[-7px] translate-y-[25px] hover:translate-y-[-7px] active:translate-y-[-7px] duration-[0.4s] max-sm:text-[0px] ">Edit
+                                    a file
+                                </button>
+                                <button
+                                    class="text-white mt-[90px] text-center max-w-[160px] w-full bg-[rgba(29,89,145,1)] px-[30px] py-[12px] rounded-[7px] active:scale-[0.90] duration-[0.3s] cursor-pointer border-[2px] hover:bg-[transparent] border-[rgba(29,89,145,1)] hover:text-[rgba(29,89,145,1)] max-sm:text-[14px] active:translate-y-[-7px] translate-y-[25px] hover:translate-y-[-7px] active:translate-y-[-7px] duration-[0.4s]  ">Upload
+                                </button>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-start mt-[32px]">
+                            <div>
+                                <p class="font-[600] text-[24px] leading-[28px]  max-sm:text-[18px]">Customise</p>
+                                <p class="max-w-[210px] w-full mt-[10px] text-[rgba(82,82,91,1)] max-sm:text-[12px]">
+                                    Type in a link-name or
+                                    leave it blank</p>
+                            </div>
+                            <img class="max-md:max-w-[30px] w-full max-w-[47px]" src=" /src/img/svg/no-two.svg"
+                                alt="number-two">
+                        </div>
+                        <div class=" mt-[20px]">
+                            <button
+                                class="flex gap-[3px] items-center font-[700] text-[16px] leading-[100%] text-[rgba(27,170,174,1)] cursor-pointer">Learn
+                                More <img src="/src/img/svg/arrow-btnn.svg" alt="arrow"></button>
+                        </div>
+                    </div>
+                    <!-- cards-3 -->
+                    <div class="bg-[rgba(250,250,250,1)] mx-auto max-w-[413px] w-full px-[20px] ">
+
+                        <div class="bg-[rgba(244,244,245,1)] mt-[20px] border-[rgba(228,228,231,1)] border-[1px] rounded-[10px] flex justify-between py-[5px]
+                            pl-[17px] pr-[5px]">
+                            <div class="items-center flex gap-[10px]">
+                                <p class="text-[rgba(29,89,145,1)] font-[600]">URL</p>
+                                <div class="flex gap-[60px] bg-[white] rounded-[10px] px-[13px] py-[13px] items-center">
+                                    <input type="text" name="linkk" id="linkk" placeholder="http://www.figma.com"
+                                        class="outline-none">
+                                    <img class="max-sm:hidden" src="/src/img/svg/cross.svg" alt="cross">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="border-[1px] border-dotted overflow-hidden rounded-[8px] mt-[20px]">
+                            <div class="flex justify-center mt-[50px]">
+                                <img src="/src/img/svg/success.svg" alt="success">
+                            </div>
+                            <p class="text-center max-w-[210px] w-full mx-auto mt-[44px] mb-[44px]"><span
+                                    class="font-[600] text-[20px] leading-[100%]">Congrulations!</span>
+                                <br>
+                                Your file is ready to publish
+                            </p>
+                        </div>
+                        <div class="flex justify-between items-start mt-[32px]">
+                            <div>
+                                <p class="font-[600] text-[24px] leading-[28px]">Publish</p>
+                                <p class="max-w-[220px] text-[rgba(82,82,91,1)] w-full mt-[10px]">Hit the Upload
+                                    button to get a shareable link
+                                </p>
+                            </div>
+                            <img src="/src/img/svg/no-three.svg" alt="number-three">
+                        </div>
+                        <div class=" mt-[20px]">
+                            <button
+                                class="flex gap-[3px] items-center font-[700] text-[16px] leading-[100%] text-[rgba(27,170,174,1)] cursor-pointer">Learn
+                                More <img src="/src/img/svg/arrow-btnn.svg" alt="arrow"></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- reviwes-section -->
+        <section class="bg-[#EFF6FF] h-[1409px]">
+            <div class="max-w-[1280px] w-full mx-auto px-3">
+                <div class="flex justify-center items-center">
+                    <button
+                        class="font-[500] text-[14px] cursor-pointer border-[1px] border-[rgba(29,89,145,1)] hover:bg-[transparent] hover:text-[rgba(29,89,145,1)] active:scale-[0.90] duration-[0.3s] active:bg-[transparent] active:border-[1px] active:text-[rgba(29,89,145,1)] active:border-[rgba(29,89,145,1)] text-white bg-[rgba(29,89,145,1)] px-[20px] py-[10px] rounded-[110px] mt-[110px]">Reviews</button>
+                </div>
+                <h2
+                    class="font-[700] text-[44px] leading-[50px] text-center mt-[14px] max-md:text-[30px] max-sm:text-[23px]">
+                    What Our Customers Says</h2>
+                <p
+                    class="font-[400] text-[16px] leading-[22px] text-center mt-[8px] max-w-[520px] w-full mx-auto max-sm:text-[14px]">
+                    Lorem ipsum dolor sit amet, elit, sed do eiusmod tempor incididunt <br> ut
+                    labore
+                    et
+                    dolore aliqua. Ut enim ad minim veniam</p>
+
+                <div class="swiper mySwiper mt-[40px] ">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide !flex !justify-center">
+                            <div class="max-w-[309px] w-full">
+                                <div
+                                    class="bg-[url(src/img/png/cards-bg.png)] bg-center bg-no-repeat bg-center w-[309px] h-[266px] pl-[25px] pt-[27px] ">
+                                    <img src="/src/img/png/rating-stars.png" alt="stars">
+                                    <p class="max-w-[259px] w-full leading-[25px]">Lorem Ipsum is simply dummy text of
+                                        the
+                                        printing and typesetting
+                                        industry. Lorem Ipsum
+                                        has been the industry's standard dummy text ever since</p>
+                                    <button
+                                        class="bg-white text-[#1BAAAE] underline underline:bg-[#1BAAAE]  font-medium">Read
+                                        more</button>
+                                </div>
+                                <div class="flex gap-[15px] items-center">
+                                    <img src="/src/img/png/avtar-sarah.png" alt="avtar-sarah">
+                                    <div>
+                                        <div class="flex gap-[6px] pt-[7px]">
+                                            <h3>Sarah Taylor</h3>
+                                            <img src="/src/img/png/tick.png" alt="blue-tick">
+                                        </div>
+                                        <span class="text-[#52525B] pt-1">Customer</span>
+                                        <img class="pt-2" src="/src/img/png/company-logo.png" alt="company-logo">
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                        <div class="swiper-slide !flex !justify-center">
+                            <div class="max-w-[309px] w-full">
+                                <div
+                                    class="bg-[url(src/img/png/cards-bg.png)] bg-center bg-no-repeat bg-center w-[309px] h-[266px] pl-[25px] pt-[27px] ">
+                                    <img src="/src/img/png/rating-stars.png" alt="five-stars">
+                                    <p class="max-w-[259px] w-full leading-[25px]">Lorem Ipsum is simply dummy text of
+                                        the
+                                        printing and typesetting
+                                        industry. Lorem Ipsum
+                                        has been the industry's standard dummy text ever since</p>
+                                    <button
+                                        class="bg-white text-[#1BAAAE] underline underline:bg-[#1BAAAE]  font-medium">Read
+                                        more</button>
+                                </div>
+                                <div class="flex gap-[15px] items-center">
+                                    <img class="h-[69px] w-[69px] rounded-[50px] " src="/src/img/png/ema.png" alt="ema">
+                                    <div>
+                                        <div class="flex gap-[6px] pt-[7px]">
+                                            <h3>Emma Watson</h3>
+                                            <img src="/src/img/png/tick.png" alt="blue-tick">
+                                        </div>
+                                        <span class="text-[#52525B] pt-1">Customer</span>
+                                        <img class="pt-2" src="/src/img/png/company-logo.png" alt="company-logo">
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                        <div class="swiper-slide !flex !justify-center">
+                            <div class="max-w-[309px] w-full">
+                                <div
+                                    class="bg-[url(src/img/png/cards-bg.png)] bg-center bg-no-repeat bg-center w-[309px] h-[266px] pl-[25px] pt-[27px] ">
+                                    <img src="/src/img/png/rating-stars.png" alt="five-stars">
+                                    <p class="max-w-[259px] w-full leading-[25px]">Lorem Ipsum is simply dummy text of
+                                        the
+                                        printing and typesetting
+                                        industry. Lorem Ipsum
+                                        has been the industry's standard dummy text ever since</p>
+                                    <button
+                                        class="bg-white text-[#1BAAAE] underline underline:bg-[#1BAAAE]  font-medium">Read
+                                        more</button>
+                                </div>
+                                <div class="flex gap-[15px] items-center">
+                                    <img class="h-[69px] w-[69px] rounded-[50px] " src="/src/img/png/erica.png"
+                                        alt="erica">
+                                    <div>
+                                        <div class="flex gap-[6px] pt-[7px]">
+                                            <h3>Sarah Taylor</h3>
+                                            <img src="/src/img/png/tick.png" alt="blue-tick">
+                                        </div>
+                                        <span class="text-[#52525B] pt-1">Customer</span>
+                                        <img class="pt-2" src="/src/img/png/company-logo.png" alt="company-logo">
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                        <div class="swiper-slide !flex !justify-center">
+                            <div class="max-w-[309px] w-full">
+                                <div
+                                    class="bg-[url(src/img/png/cards-bg.png)] bg-center bg-no-repeat bg-center w-[309px] h-[266px] pl-[25px] pt-[27px] ">
+                                    <img src="/src/img/png/rating-stars.png" alt="five-stars">
+                                    <p class="max-w-[259px] w-full leading-[25px]">Lorem Ipsum is simply dummy text of
+                                        the
+                                        printing and typesetting
+                                        industry. Lorem Ipsum
+                                        has been the industry's standard dummy text ever since</p>
+                                    <button
+                                        class="bg-white text-[#1BAAAE] underline underline:bg-[#1BAAAE]  font-medium">Read
+                                        more</button>
+                                </div>
+                                <div class="flex gap-[15px] items-center">
+                                    <img class="h-[69px] w-[69px] rounded-[50px] " src="/src/img/png/ema.png" alt="ema">
+                                    <div>
+                                        <div class="flex gap-[6px] pt-[7px]">
+                                            <h3>Emma Watson</h3>
+                                            <img src="/src/img/png/tick.png" alt="blue-tick">
+                                        </div>
+                                        <span class="text-[#52525B] pt-1">Customer</span>
+                                        <img class="pt-2" src="/src/img/png/company-logo.png" alt="company-logo">
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                        <div class="swiper-slide max-md:!flex !justify-center">
+                            <div class="max-w-[309px] w-full">
+                                <div
+                                    class="bg-[url(src/img/png/cards-bg.png)] bg-center bg-no-repeat bg-center w-[309px] h-[266px] pl-[25px] pt-[27px] ">
+                                    <img src="/src/img/png/rating-stars.png" alt="five-stars">
+                                    <p class="max-w-[259px] w-full leading-[25px]">Lorem Ipsum is simply dummy text of
+                                        the
+                                        printing and typesetting
+                                        industry. Lorem Ipsum
+                                        has been the industry's standard dummy text ever since</p>
+                                    <button
+                                        class="bg-white text-[#1BAAAE] underline underline:bg-[#1BAAAE]  font-medium">Read
+                                        more</button>
+                                </div>
+                                <div class="flex gap-[15px] items-center">
+                                    <img src="/src/img/png/avtar-sarah.png" alt="avtar-sarah">
+                                    <div>
+                                        <div class="flex gap-[6px] pt-[7px]">
+                                            <h3>Devid John</h3>
+                                            <img src="/src/img/png/tick.png" alt="blue-tick">
+                                        </div>
+                                        <span class="text-[#52525B] pt-1">Customer</span>
+                                        <img class="pt-2" src="/src/img/png/company-logo.png" alt="company-logo">
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="mt-[57px] items-center">
+                        <div class="swiper-button-next"> <img src="/src/img/svg/navigation-next.svg"
+                                alt="navigation-next"></div>
+                        <div class="swiper-button-prev"><img src="/src/img/svg/navigation-prev.svg"
+                                alt="navigation-prev"></div>
+                        <div class="swiper-pagination"></div>
+                    </div>
+                </div>
+                <div class="flex flex-col justify-center items-center gap-[9px] pt-[100px]">
+                    <div>
+                        <button
+                            class="w-[111px] h-[38px] bg-[#1D5991] rounded-[110px] text-white text-[14px] font-medium cursor-pointer active:bg-transparent duration-[0.3s] active:text-[#1D5991] active:border-[1px] active:border-[#1D5991] active:scale-[0.9] hover:bg-[transparent] hover:text-[#1D5991] hover:border-[#1D5991] hover:border-[1px]">Categories</button>
+                    </div>
+                    <h2 class="text-[44px] font-bold text-center max-md:text-[30px] max-sm:text-[22px]">Our Services
+                    </h2>
+                    <p class="text-center max-sm:text-[12px]">Lorem ipsum dolor sit amet, elit, sed do eiusmod tempor
+                        incididunt <br> ut
+                        labore et dolore
+                        aliqua. Ut
+                        enim ad minim veniam</p>
+                </div>
+            </div>
+        </section>
+        <!-- our-serivies-cards-section -->
+        <section class="mt-[-377px]">
+            <div class="bg-[white] shadow-[0px_4px_48px_0px_rgba(0,0,0,0.1)] px-[12px]  max-w-[1280px] w-full mx-auto  rounded-[23px] mb-[80px] flex flex-wrap justify-center gap-[26px]
+                        items-center ">
+                <div
+                    class="max-w-[198px] w-full flex flex-col group gap-[15px] justify-center items-center hover:bg-[rgba(27,170,174,0.1)] pt-[32px]">
+                    <div class="relative w-[54px] fill-[#959595] group-hover:fill-[#22ADB1]">
+                        <svg width="54" height="54" viewBox="0 0 54 54" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path class="fill-[#959595] group-hover:fill-[#1D5991]"
+                                d="M54.0001 50.4V49.5C54.0001 49.0226 53.8105 48.5648 53.4729 48.2272C53.1354 47.8896 52.6775 47.7 52.2001 47.7H51.491C51.565 47.4967 51.6142 47.2851 51.6376 47.07L53.0876 31.743C53.1238 31.3709 53.0819 30.9953 52.9644 30.6403C52.847 30.2854 52.6567 29.9589 52.4057 29.6818C52.1547 29.4047 51.8486 29.1831 51.5069 29.0312C51.1653 28.8794 50.7956 28.8006 50.4217 28.8H29.4679C28.46 24.9805 27.9333 21.0501 27.9001 17.1V11.7C27.9001 8.59697 26.6675 5.62103 24.4733 3.42685C22.2791 1.23267 19.3032 0 16.2001 0C13.0971 0 10.1212 1.23267 7.927 3.42685C5.73282 5.62103 4.50015 8.59697 4.50015 11.7V17.1C4.45224 21.9346 3.67892 26.7347 2.20605 31.3398C1.51803 31.9202 0.964393 32.6432 0.583501 33.4587C0.202609 34.2743 0.00356181 35.1629 0.000148253 36.063V51.3C-0.00729947 52.0075 0.266129 52.689 0.760469 53.1952C1.25481 53.7013 1.92971 53.9907 2.63715 54H50.4002C51.3549 54 52.2706 53.6207 52.9457 52.9456C53.6209 52.2705 54.0001 51.3548 54.0001 50.4ZM51.068 30.8862C51.1523 30.9782 51.2163 31.0871 51.2557 31.2056C51.2951 31.3241 51.309 31.4496 51.2965 31.5738L49.8466 46.8954C49.828 47.1146 49.7277 47.3189 49.5658 47.4679C49.4038 47.6168 49.1919 47.6997 48.9718 47.7H28.4284C28.2085 47.6997 27.9967 47.617 27.8348 47.4682C27.6729 47.3194 27.5726 47.1154 27.5536 46.8963L26.1001 31.5738C26.0877 31.4496 26.1016 31.3241 26.141 31.2056C26.1804 31.0871 26.2444 30.9782 26.3287 30.8862C26.4105 30.7951 26.5108 30.7225 26.6228 30.6731C26.7349 30.6238 26.8561 30.5988 26.9785 30.6H50.4217C50.5436 30.5993 50.6641 30.6245 50.7755 30.6738C50.8869 30.7232 50.9866 30.7956 51.068 30.8862ZM26.9785 28.8C26.6207 28.8015 26.2668 28.8749 25.9378 29.0158C25.6088 29.1566 25.3115 29.362 25.0633 29.6199L21.2401 29.0178C21.0883 28.9934 20.9502 28.9153 20.8511 28.7977C20.752 28.6801 20.6984 28.5308 20.7001 28.377V27.4275C21.8436 26.64 22.8182 25.6321 23.567 24.463C24.3158 23.2939 24.8236 21.987 25.0606 20.619C25.4717 20.5291 25.8638 20.3677 26.2189 20.142C26.4335 23.0624 26.8981 25.959 27.6076 28.8H26.9785ZM24.3001 15.3C24.7775 15.3 25.2354 15.4896 25.5729 15.8272C25.9105 16.1648 26.1001 16.6226 26.1001 17.1C26.1001 17.5774 25.9105 18.0352 25.5729 18.3728C25.2354 18.7104 24.7775 18.9 24.3001 18.9C24.0871 18.9001 23.881 18.9758 23.7185 19.1135C23.556 19.2513 23.4477 19.4422 23.4127 19.6524C22.5082 25.0749 18.9622 27 16.2001 27C13.438 27 9.89205 25.0749 8.98755 19.6524C8.95261 19.4422 8.84426 19.2513 8.68177 19.1135C8.51928 18.9758 8.31318 18.9001 8.10015 18.9C7.62276 18.9 7.16492 18.7104 6.82736 18.3728C6.48979 18.0352 6.30015 17.5774 6.30015 17.1C6.30015 16.6226 6.48979 16.1648 6.82736 15.8272C7.16492 15.4896 7.62276 15.3 8.10015 15.3C8.33884 15.3 8.56776 15.2052 8.73654 15.0364C8.90533 14.8676 9.00015 14.6387 9.00015 14.4C8.99722 14.1596 9.08405 13.9268 9.24367 13.747C9.40329 13.5673 9.62421 13.4535 9.86325 13.428C13.098 13.2944 16.185 12.0376 18.5932 9.8739C18.969 10.7035 19.5231 11.4401 20.2159 12.0312C20.9088 12.6223 21.7234 13.0535 22.6018 13.2939C22.823 13.3413 23.0218 13.4615 23.1665 13.6353C23.3112 13.8091 23.3935 14.0264 23.4001 14.2524V14.4C23.4001 14.6387 23.495 14.8676 23.6638 15.0364C23.8325 15.2052 24.0615 15.3 24.3001 15.3ZM13.5001 28.377V28.3257C15.2446 28.9583 17.1557 28.9583 18.9001 28.3257V28.377C18.8961 28.962 19.1032 29.5288 19.4834 29.9734C19.8637 30.418 20.3916 30.7104 20.9701 30.7971L21.8368 30.9339C20.845 33.102 18.9559 34.2 16.2001 34.2C13.4443 34.2 11.5543 33.1011 10.5679 30.933L11.4337 30.7971C12.0117 30.7097 12.5387 30.4169 12.9182 29.9724C13.2977 29.5279 13.5043 28.9615 13.5001 28.377ZM16.2001 1.8C17.5008 1.7981 18.789 2.05288 19.991 2.54973C21.1929 3.04658 22.2851 3.77574 23.2047 4.69541C24.1244 5.61509 24.8536 6.70721 25.3504 7.90919C25.8473 9.11117 26.102 10.3994 26.1001 11.7V13.9932C25.7946 13.8119 25.4636 13.6772 25.1182 13.5936C24.9882 13.0985 24.7275 12.6474 24.3633 12.2877C23.9991 11.9279 23.5449 11.6727 23.0482 11.5488C22.4224 11.3703 21.8433 11.0568 21.3518 10.6303C20.8602 10.2037 20.4682 9.67457 20.2033 9.0801C20.0796 8.82226 19.8959 8.59782 19.6676 8.42558C19.4393 8.25333 19.173 8.1383 18.8911 8.0901C18.6088 8.04114 18.3188 8.05947 18.0448 8.14361C17.7709 8.22774 17.5206 8.3753 17.3143 8.5743C15.2114 10.4456 12.5232 11.5274 9.71025 11.6343C9.1631 11.6846 8.6434 11.897 8.21759 12.2442C7.79177 12.5915 7.47921 13.0579 7.31985 13.5837C6.96085 13.6663 6.61686 13.8042 6.30015 13.9923V11.7C6.30324 9.07531 7.34727 6.559 9.20321 4.70306C11.0592 2.84712 13.5755 1.8031 16.2001 1.8ZM6.18045 20.1411C6.53561 20.3676 6.92807 20.5294 7.33965 20.619C7.5767 21.987 8.0845 23.2939 8.83328 24.463C9.58206 25.6321 10.5567 26.64 11.7001 27.4275V28.377C11.7017 28.5315 11.6475 28.6813 11.5475 28.799C11.4475 28.9167 11.3083 28.9944 11.1556 29.0178L5.27865 29.9439C4.99388 29.9869 4.71263 30.0507 4.43715 30.1347C5.34892 26.8697 5.93291 23.522 6.18045 20.1411ZM1.80015 51.3V36.063C1.8037 35.0112 2.18363 33.9953 2.87119 33.1993C3.55874 32.4033 4.50851 31.8797 5.54865 31.7232L8.74005 31.221C9.55275 33.2784 11.5111 36 16.2001 36C20.8891 36 22.8475 33.2784 23.6602 31.2219L24.3163 31.3254C24.3055 31.4644 24.3055 31.604 24.3163 31.743L25.7626 47.07C25.7859 47.2852 25.8351 47.4967 25.9093 47.7H25.2001C24.7228 47.7 24.2649 47.8896 23.9274 48.2272C23.5898 48.5648 23.4001 49.0226 23.4001 49.5V50.4C23.4039 51.0338 23.5766 51.6552 23.9005 52.2H2.63715C2.40692 52.1913 2.18952 52.0917 2.03262 51.923C1.87572 51.7543 1.79212 51.5303 1.80015 51.3ZM52.2001 50.4C52.2001 50.8774 52.0105 51.3352 51.6729 51.6728C51.3354 52.0104 50.8775 52.2 50.4002 52.2H27.0001C26.5228 52.2 26.0649 52.0104 25.7274 51.6728C25.3898 51.3352 25.2001 50.8774 25.2001 50.4V49.5H52.2001V50.4Z" />
+                        </svg>
+                        <svg class="absolute right-2 bottom-[8px] fill-[#959595] group-hover:fill-[#22ADB1]" width="18"
+                            height="42" viewBox="0 0 18 42" xmlns="http://www.w3.org/2000/svg">
+                            <path class="fill-[#959595] group-hover:fill-[#22ADB1]"
+                                d="M1.8 41.3996H3.6C4.07739 41.3996 4.53523 41.2099 4.87279 40.8724C5.21036 40.5348 5.4 40.077 5.4 39.5996V37.7996C5.39799 37.3437 5.22304 36.9055 4.91049 36.5736C4.59794 36.2416 4.17107 36.0407 3.7161 36.0113C3.83205 35.3632 4.14203 34.7655 4.60502 34.2974C5.06801 33.8292 5.6622 33.5127 6.309 33.3896C6.33203 33.8496 6.53056 34.2834 6.86374 34.6015C7.19691 34.9196 7.63936 35.0979 8.1 35.0996H9.9C10.3606 35.0979 10.8031 34.9196 11.1363 34.6015C11.4694 34.2834 11.668 33.8496 11.691 33.3896C12.3396 33.5089 12.9361 33.8242 13.4001 34.2929C13.864 34.7617 14.1731 35.3614 14.2857 36.0113C13.8304 36.0402 13.4031 36.241 13.0902 36.573C12.7772 36.905 12.602 37.3434 12.6 37.7996V39.5996C12.6 40.077 12.7896 40.5348 13.1272 40.8724C13.4648 41.2099 13.9226 41.3996 14.4 41.3996H16.2C16.6774 41.3996 17.1352 41.2099 17.4728 40.8724C17.8104 40.5348 18 40.077 18 39.5996V37.7996C18 37.3222 17.8104 36.8643 17.4728 36.5268C17.1352 36.1892 16.6774 35.9996 16.2 35.9996H16.1208C15.9689 35.0141 15.5659 34.0843 14.9508 33.2996H17.1C17.3387 33.2996 17.5676 33.2048 17.7364 33.036C17.9052 32.8672 18 32.6383 18 32.3996C18 32.1609 17.9052 31.932 17.7364 31.7632C17.5676 31.5944 17.3387 31.4996 17.1 31.4996H11.7C11.7 31.0222 11.5104 30.5644 11.1728 30.2268C10.8352 29.8892 10.3774 29.6996 9.9 29.6996H8.1C7.62261 29.6996 7.16477 29.8892 6.82721 30.2268C6.48964 30.5644 6.3 31.0222 6.3 31.4996H0.9C0.661305 31.4996 0.432386 31.5944 0.263603 31.7632C0.0948205 31.932 0 32.1609 0 32.3996C0 32.6383 0.0948205 32.8672 0.263603 33.036C0.432386 33.2048 0.661305 33.2996 0.9 33.2996H3.0519C2.43676 34.0843 2.03385 35.0141 1.8819 35.9996H1.8C1.32261 35.9996 0.864772 36.1892 0.527206 36.5268C0.189641 36.8643 0 37.3222 0 37.7996V39.5996C0 40.077 0.189641 40.5348 0.527206 40.8724C0.864772 41.2099 1.32261 41.3996 1.8 41.3996ZM16.2 39.5996H14.4V37.7996H16.2V39.5996ZM8.1 31.4996H9.9V33.2996H8.1V31.4996ZM1.8 37.7996H3.6V39.5996H1.8V37.7996ZM15.9372 10.4495L11.16 1.28928C10.9506 0.899581 10.6395 0.573914 10.2598 0.346898C9.88011 0.119881 9.44599 0 9.0036 0C8.56121 0 8.12709 0.119881 7.74739 0.346898C7.36769 0.573914 7.0566 0.899581 6.8472 1.28928L2.0628 10.4495C1.85091 10.8578 1.76531 11.3199 1.81692 11.777C1.86853 12.2341 2.055 12.6655 2.3526 13.0163L4.7556 15.791C4.39969 16.0392 4.10883 16.3695 3.90768 16.7539C3.70652 17.1384 3.60098 17.5657 3.6 17.9996V19.7996C3.6 20.5157 3.88446 21.2024 4.39081 21.7088C4.89716 22.2151 5.58392 22.4996 6.3 22.4996H11.7C12.4161 22.4996 13.1028 22.2151 13.6092 21.7088C14.1155 21.2024 14.4 20.5157 14.4 19.7996V17.9996C14.399 17.5657 14.2935 17.1384 14.0923 16.7539C13.8912 16.3695 13.6003 16.0392 13.2444 15.791L15.6582 13.001C15.9516 12.6508 16.1346 12.2216 16.1843 11.7675C16.2339 11.3134 16.1479 10.8548 15.9372 10.4495ZM9.9 10.7996C9.9 10.9776 9.84722 11.1516 9.74832 11.2996C9.64943 11.4476 9.50887 11.5629 9.34441 11.6311C9.17996 11.6992 8.999 11.717 8.82442 11.6823C8.64983 11.6476 8.48947 11.5618 8.3636 11.436C8.23774 11.3101 8.15202 11.1497 8.11729 10.9752C8.08257 10.8006 8.10039 10.6196 8.16851 10.4552C8.23663 10.2907 8.35198 10.1501 8.49999 10.0513C8.64799 9.95236 8.822 9.89958 9 9.89958C9.23869 9.89958 9.46761 9.9944 9.6364 10.1632C9.80518 10.332 9.9 10.5609 9.9 10.7996ZM12.6 19.7996C12.6 20.0383 12.5052 20.2672 12.3364 20.436C12.1676 20.6048 11.9387 20.6996 11.7 20.6996H6.3C6.06131 20.6996 5.83239 20.6048 5.6636 20.436C5.49482 20.2672 5.4 20.0383 5.4 19.7996V17.9996C5.4 17.7609 5.49482 17.532 5.6636 17.3632C5.83239 17.1944 6.06131 17.0996 6.3 17.0996H11.7C11.9387 17.0996 12.1676 17.1944 12.3364 17.3632C12.5052 17.532 12.6 17.7609 12.6 17.9996V19.7996ZM14.2866 11.8382L11.2896 15.2996H6.7113L3.7251 11.8508C3.65789 11.7739 3.61555 11.6785 3.60366 11.5772C3.59177 11.4758 3.61089 11.3732 3.6585 11.2829L8.1 2.77068V8.26518C7.49951 8.47748 6.9934 8.89524 6.67113 9.44461C6.34886 9.99398 6.23118 10.6396 6.33888 11.2673C6.44659 11.8951 6.77275 12.4645 7.25971 12.8751C7.74667 13.2856 8.36308 13.5108 9 13.5108C9.63692 13.5108 10.2533 13.2856 10.7403 12.8751C11.2273 12.4645 11.5534 11.8951 11.6611 11.2673C11.7688 10.6396 11.6511 9.99398 11.3289 9.44461C11.0066 8.89524 10.5005 8.47748 9.9 8.26518V2.77158L14.3415 11.2829C14.3884 11.3705 14.4082 11.47 14.3985 11.5689C14.3887 11.6677 14.3497 11.7615 14.2866 11.8382Z" />
+                        </svg>
+                    </div>
+                    <p class="text-[18px] font-medium group-hover:text-[#1BAAAE]">Designers & Artists</p>
+                    <div class="w-[198px] h-1  bg-[#E6E6E6] group-hover:bg-[#1BAAAE]"></div>
+                </div>
+                <div
+                    class="max-w-[171px] w-full flex flex-col group gap-[15px] justify-center items-center hover:bg-[rgba(27,170,174,0.1)] pt-[32px]">
+                    <div class="relative w-[54px] fill-[#959595] group-hover:fill-[#22ADB1]">
+                        <svg width="54" height="54" viewBox="0 0 54 54" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path class="group-hover:fill-[#1D5991]"
+                                d="M47.0323 38.3278V34.8387C47.0309 33.6842 46.5716 32.5773 45.7552 31.7609C44.9388 30.9445 43.832 30.4853 42.6774 30.4839H35.3456C36.1518 28.9967 36.8021 27.4302 37.2861 25.8094L40.5958 23.1608C41.1103 22.7501 41.4863 22.1914 41.6733 21.5603C41.8603 20.9291 41.8492 20.2557 41.6414 19.6311C41.4337 19.0065 41.0393 18.4606 40.5116 18.0671C39.9838 17.6736 39.3481 17.4515 38.6901 17.4307L40.6306 12.0951C41.1258 10.7335 41.2854 9.27253 41.096 7.83607C40.9066 6.39962 40.3737 5.02998 39.5426 3.84321C38.7114 2.65644 37.6064 1.6875 36.3212 1.0185C35.036 0.349489 33.6085 0.000123649 32.1596 9.17688e-07H24.7651C19.2321 -0.00137904 13.8103 1.55358 9.11903 4.48723C8.97808 4.57454 8.86498 4.70027 8.79302 4.84964C8.72106 4.99902 8.69323 5.16583 8.71281 5.33047C8.73238 5.49512 8.79854 5.65075 8.90352 5.77909C9.0085 5.90743 9.14792 6.00314 9.30542 6.05497L11.4053 6.75174C11.6943 6.84816 11.9606 7.0026 12.1878 7.20561C12.415 7.40862 12.5983 7.6559 12.7265 7.93229C12.8547 8.20868 12.9251 8.50836 12.9334 8.81292C12.9416 9.11749 12.8875 9.42053 12.7745 9.70345C12.5658 10.225 12.4699 10.7849 12.4932 11.3462C12.5165 11.9075 12.6583 12.4575 12.9095 12.96L15.1548 17.4464C14.5125 17.4975 13.9004 17.7406 13.398 18.1441C12.8955 18.5475 12.526 19.0928 12.3375 19.7089C12.1489 20.3251 12.1499 20.9837 12.3405 21.5993C12.531 22.2148 12.9022 22.7589 13.4059 23.1608L16.7156 25.8094C17.1991 27.4302 17.8488 28.9967 18.6544 30.4839H11.3226C10.168 30.4853 9.06116 30.9445 8.24477 31.7609C7.42838 32.5773 6.96912 33.6842 6.96774 34.8387V38.3278C4.90637 39.1889 3.14533 40.6398 1.9057 42.4984C0.666065 44.3569 0.00308883 46.5402 0 48.7742V53.129C0 53.36 0.0917624 53.5816 0.255101 53.7449C0.418439 53.9082 0.639973 54 0.870968 54H53.129C53.36 54 53.5816 53.9082 53.7449 53.7449C53.9082 53.5816 54 53.36 54 53.129V48.7742C53.9969 46.5402 53.3339 44.3569 52.0943 42.4984C50.8547 40.6398 49.0936 39.1889 47.0323 38.3278ZM33.9677 17.4194H28.7419C28.5109 17.4194 28.2894 17.5111 28.1261 17.6745C27.9627 17.8378 27.871 18.0593 27.871 18.2903V19.1613H26.129V18.2903C26.129 18.0593 26.0373 17.8378 25.8739 17.6745C25.7106 17.5111 25.4891 17.4194 25.2581 17.4194H17.4194V16.1434L22.8559 12.5193C24.0258 11.7377 25.4015 11.3212 26.8084 11.3226C28.8212 11.3202 30.7738 10.6352 32.3469 9.37945L33.77 8.2411L35.2637 10.483C36.1237 11.7698 36.5821 13.2831 36.5806 14.8308V17.4194H33.9677ZM33.0968 19.1613V21.7742C33.0968 22.0052 33.005 22.2267 32.8417 22.3901C32.6783 22.5534 32.4568 22.6452 32.2258 22.6452H30.4839C30.2529 22.6452 30.0313 22.5534 29.868 22.3901C29.7047 22.2267 29.6129 22.0052 29.6129 21.7742V19.1613H33.0968ZM24.3871 19.1613V21.7742C24.3871 22.0052 24.2953 22.2267 24.132 22.3901C23.9687 22.5534 23.7471 22.6452 23.5161 22.6452H21.7742C21.5432 22.6452 21.3217 22.5534 21.1583 22.3901C20.995 22.2267 20.9032 22.0052 20.9032 21.7742V19.1613H24.3871ZM40.0645 20.6419C40.065 20.8641 40.0152 21.0836 39.919 21.2838C39.8228 21.4841 39.6826 21.6601 39.5088 21.7986L37.9298 23.0615C38.16 21.7736 38.2867 20.4694 38.3086 19.1613H38.5839C38.9766 19.1613 39.3532 19.3173 39.6308 19.595C39.9085 19.8726 40.0645 20.2492 40.0645 20.6419ZM14.391 10.3506C14.5922 9.84736 14.6885 9.30833 14.674 8.76656C14.6594 8.22478 14.5343 7.6917 14.3064 7.2C14.0784 6.7083 13.7524 6.26836 13.3484 5.90716C12.9443 5.54597 12.4707 5.27113 11.9566 5.09952L11.6901 5.01242C15.7135 2.86442 20.2042 1.74113 24.7651 1.74194H32.1596C33.3282 1.74216 34.4795 2.02397 35.5161 2.5635C36.5526 3.10304 37.4439 3.88442 38.1144 4.84147C38.785 5.79852 39.215 6.90305 39.3681 8.06155C39.5212 9.22004 39.393 10.3984 38.9941 11.4968L38.2372 13.5784C38.048 12.1241 37.5265 10.7329 36.713 9.51271L34.6924 6.48087C34.6253 6.38045 34.5381 6.29507 34.4363 6.23014C34.3345 6.16522 34.2203 6.12218 34.101 6.10374C33.9817 6.08573 33.86 6.09244 33.7435 6.12345C33.6269 6.15447 33.5179 6.20913 33.4234 6.28403L31.259 8.01987C29.9945 9.02819 28.4257 9.57835 26.8084 9.58065C25.0573 9.57905 23.3453 10.0974 21.8892 11.07L16.065 14.9528C16.011 14.9894 15.9613 15.0321 15.9169 15.0799L14.4676 12.1805C14.3264 11.8982 14.2466 11.5891 14.2333 11.2737C14.2201 10.9583 14.2739 10.6437 14.391 10.3506ZM14.492 21.8003C14.2516 21.6089 14.0767 21.3475 13.9916 21.0523C13.9064 20.757 13.9152 20.4426 14.0168 20.1526C14.1183 19.8626 14.3076 19.6114 14.5583 19.4337C14.8091 19.2561 15.1089 19.1609 15.4161 19.1613H15.6896C15.7115 20.47 15.8382 21.7748 16.0685 23.0632L14.492 21.8003ZM17.4333 19.1613H19.1613V21.7742C19.1613 22.4672 19.4366 23.1318 19.9266 23.6218C20.4166 24.1118 21.0812 24.3871 21.7742 24.3871H23.5161C24.2091 24.3871 24.8737 24.1118 25.3637 23.6218C25.8537 23.1318 26.129 22.4672 26.129 21.7742V20.9032H27.871V21.7742C27.871 22.4672 28.1463 23.1318 28.6363 23.6218C29.1263 24.1118 29.7909 24.3871 30.4839 24.3871H32.2258C32.9188 24.3871 33.5834 24.1118 34.0734 23.6218C34.5634 23.1318 34.8387 22.4672 34.8387 21.7742V19.1613H36.5667C36.4991 23.1534 35.3845 27.0577 33.3345 30.4839H20.6655C18.6155 27.0577 17.5009 23.1534 17.4333 19.1613ZM11.3226 32.2258H42.6774C43.3704 32.2258 44.035 32.5011 44.525 32.9911C45.015 33.4811 45.2903 34.1457 45.2903 34.8387V52.2581H8.70968V34.8387C8.70968 34.1457 8.98496 33.4811 9.47498 32.9911C9.96499 32.5011 10.6296 32.2258 11.3226 32.2258ZM1.74194 48.7742C1.7443 47.0094 2.23337 45.2794 3.15535 43.7746C4.07733 42.2698 5.3965 41.0484 6.96774 40.2448V52.2581H1.74194V48.7742ZM52.2581 52.2581H47.0323V40.2448C48.6034 41.0485 49.9226 42.2699 50.8445 43.7747C51.7665 45.2795 52.2556 47.0094 52.2581 48.7742V52.2581Z"
+                                fill="#959595" />
+                        </svg>
+                        <svg class="absolute left-[17px] bottom-[4px]" width="20" height="17" viewBox="0 0 20 17"
+                            fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path class="group-hover:fill-[#22ADB1]"
+                                d="M9.58046 16.2932C10.2695 16.2932 10.9431 16.0889 11.516 15.7061C12.0889 15.3232 12.5355 14.7791 12.7991 14.1425C13.0628 13.5059 13.1318 12.8055 12.9974 12.1297C12.863 11.4538 12.5312 10.8331 12.0439 10.3459C11.5567 9.85863 10.9359 9.52682 10.2601 9.39239C9.58432 9.25797 8.88383 9.32696 8.24724 9.59065C7.61065 9.85433 7.06654 10.3009 6.68373 10.8738C6.30091 11.4467 6.09659 12.1203 6.09659 12.8093C6.09659 13.7333 6.46364 14.6194 7.11699 15.2728C7.77034 15.9261 8.65648 16.2932 9.58046 16.2932ZM9.58046 11.0674C9.92498 11.0674 10.2618 11.1695 10.5482 11.361C10.8347 11.5524 11.058 11.8244 11.1898 12.1427C11.3216 12.461 11.3561 12.8113 11.2889 13.1492C11.2217 13.4871 11.0558 13.7974 10.8122 14.0411C10.5686 14.2847 10.2582 14.4506 9.9203 14.5178C9.58239 14.585 9.23215 14.5505 8.91385 14.4187C8.59555 14.2868 8.3235 14.0636 8.13209 13.7771C7.94069 13.4906 7.83852 13.1538 7.83852 12.8093C7.83852 12.3473 8.02205 11.9043 8.34873 11.5776C8.6754 11.2509 9.11847 11.0674 9.58046 11.0674ZM3.73888 8.19929L4.97043 6.96774L2.10233 4.09965L4.97043 1.23155L3.73888 0L0.255007 3.48387C0.0917256 3.6472 0 3.8687 0 4.09965C0 4.3306 0.0917256 4.55209 0.255007 4.71542L3.73888 8.19929ZM15.422 8.19929L18.9059 4.71542C19.0692 4.55209 19.1609 4.3306 19.1609 4.09965C19.1609 3.8687 19.0692 3.6472 18.9059 3.48387L15.422 0L14.1905 1.23155L17.0586 4.09965L14.1905 6.96774L15.422 8.19929ZM6.27078 7.06006L11.4966 0.0931955L12.8901 1.13835L7.66346 8.1061L6.27078 7.06006Z"
+                                fill="#959595" />
+                        </svg>
+
+
+                    </div>
+                    <p class="text-[18px] font-medium group-hover:text-[#1BAAAE]">Developers</p>
+                    <div class="w-[171px] h-1  bg-[#E6E6E6] group-hover:bg-[#1BAAAE]"></div>
+                </div>
+                <div
+                    class="max-w-[171px] w-full h-[147px] flex flex-col group gap-[15px] justify-center items-center hover:bg-[rgba(27,170,174,0.1)] pt-[32px]   ">
+                    <div class="relative w-[54px] fill-[#959595] group-hover:fill-[#22ADB1]">
+                        <svg width="54" height="52" viewBox="0 0 54 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path class="group-hover:fill-[#1D5991]"
+                                d="M14.7959 34.9021C13.4227 34.9021 12.3047 36.02 12.3047 37.3943C12.3047 38.7665 13.4227 39.8834 14.7959 39.8834C16.1692 39.8834 17.2871 38.7665 17.2871 37.3943C17.2871 36.02 16.1692 34.9021 14.7959 34.9021ZM14.7959 38.1959C14.353 38.1959 13.9923 37.8362 13.9923 37.3943C13.9923 36.9503 14.353 36.5896 14.7959 36.5896C15.2389 36.5896 15.5996 36.9503 15.5996 37.3943C15.5996 37.8362 15.2389 38.1959 14.7959 38.1959ZM53.1563 50.1214H51.5965V25.8601C51.5965 25.5427 51.4182 25.2526 51.1355 25.1081L38.1849 18.5173V6.04869C38.1849 5.58252 37.8073 5.20494 37.3412 5.20494H35.757V0.843758C35.757 0.377582 35.3794 0 34.9132 0H17.2238C16.7577 0 16.3801 0.377582 16.3801 0.843758V5.20388H14.7959C14.3298 5.20388 13.9522 5.58146 13.9522 6.04764V15.4661H5.18764C4.72146 15.4661 4.34388 15.8437 4.34388 16.3099V35.1795L0.346572 38.0936C0.256872 38.1588 0.180962 38.2411 0.123218 38.3358C0.0654735 38.4304 0.0270369 38.5356 0.0101234 38.6452C-0.0246817 38.8667 0.0312173 39.0924 0.163055 39.2738L1.85795 41.5878C2.02354 41.8135 2.27983 41.9327 2.53929 41.9327C2.71226 41.9327 2.88628 41.8799 3.03605 41.7703L4.34388 40.8168V50.1192H2.78398C2.3178 50.1192 1.94022 50.4968 1.94022 50.963C1.94022 51.4292 2.3178 51.8068 2.78398 51.8068H53.1563C53.6225 51.8068 54.0001 51.4292 54.0001 50.963C54.0001 50.4968 53.6225 50.1214 53.1563 50.1214ZM42.1727 39.5385L42.3657 39.2748C42.4976 39.0945 42.5524 38.8677 42.5187 38.6473C42.4849 38.4269 42.3636 38.2275 42.1822 38.0957L42.1727 38.0894V37.8183H45.9201V41.5562H42.1727V39.5385ZM40.5052 38.9605L39.8092 39.9119L28.2328 31.469C28.0851 31.3614 27.91 31.3066 27.736 31.3066C27.562 31.3066 27.3869 31.3604 27.2393 31.469L23.7007 34.0499L22.6988 33.3179L27.736 29.6465L40.5052 38.9605ZM18.0676 1.68752H34.0695V5.20388H18.0676V1.68752ZM15.6397 6.89245H36.4974V33.9497L28.2328 27.9221C28.0884 27.8167 27.9143 27.7599 27.7355 27.7599C27.5567 27.7599 27.3826 27.8167 27.2382 27.9221L21.2644 32.2759L15.6397 28.1752V6.89245ZM13.9522 24.2517H9.7587V20.5139H13.9522V24.2517ZM6.03139 17.1547H13.9522V18.8264H8.91494C8.44876 18.8264 8.07118 19.2039 8.07118 19.6701V25.0955C8.07118 25.5617 8.44876 25.9392 8.91494 25.9392H13.9522V28.1752L6.03139 33.9507V17.1547ZM2.72175 39.9129L2.02354 38.9605L14.7959 29.6486L27.5683 38.9616L26.8722 39.9129L15.2927 31.469C15.1483 31.3636 14.9742 31.3069 14.7954 31.3069C14.6166 31.3069 14.4425 31.3636 14.2981 31.469L2.72175 39.9129ZM12.309 50.1214V44.2899H17.2829V50.1214H12.309ZM18.9704 50.1214V43.4462C18.9704 42.98 18.5928 42.6024 18.1267 42.6024H11.4652C10.999 42.6024 10.6214 42.98 10.6214 43.4462V50.1214H6.03139V39.5881L14.7959 33.1956L23.5605 39.586V50.1214H18.9704ZM25.249 50.1214V40.8168L26.56 41.7724C26.9366 42.0466 27.4639 41.9643 27.7381 41.5888L29.4299 39.2748C29.5617 39.0937 29.6167 38.8677 29.5828 38.6462C29.548 38.4251 29.4271 38.2268 29.2463 38.0946L25.132 35.0951L27.736 33.1956L36.4985 39.586V50.1214H25.249ZM38.1849 50.1214V40.8168L39.4959 41.7724C39.6399 41.8781 39.814 41.935 39.9927 41.9348C40.1677 41.9348 40.3407 41.8789 40.4863 41.7745V42.3989C40.4863 42.865 40.8638 43.2426 41.33 43.2426H46.7649C47.2311 43.2426 47.6086 42.865 47.6086 42.3989V36.9735C47.6086 36.5073 47.2311 36.1297 46.7649 36.1297H41.33C40.9018 36.1297 40.5485 36.4493 40.4947 36.8638L38.186 35.1805V20.4105L49.91 26.3769V50.1214H38.1849Z"
+                                fill="#959595" />
+                        </svg>
+                        <div class="absolute  top-[9px] left-[17px] grid grid-cols-2 max-w-4 w-full">
+                            <svg class=" mb-[2px]" width="9" height="9" viewBox="0 0 9 9" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <rect x="0.599976" y="0.600098" width="7" height="7" rx="0.5" stroke="#959595"
+                                    group-hover:stroke="#22ADB1" stroke-width="1.2" />
+                            </svg>
+                            <svg class="ml-[2px]" width="9" height="9" viewBox="0 0 9 9" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <rect x="0.599976" y="0.600098" width="7" height="7" rx="0.5" stroke="#959595"
+                                    group-hover:stroke="#22ADB1" stroke-width="1.2" />
+                            </svg>
+                            <svg width="9" height="9" viewBox="0 0 9 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect x="0.599976" y="0.600098" width="7" height="7" rx="0.5" stroke="#959595"
+                                    group-hover:stroke="#22ADB1" stroke-width="1.2" />
+                            </svg>
+                            <svg class="ml-[2px]" width="9" height="9" viewBox="0 0 9 9" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <rect x="0.599976" y="0.600098" width="7" height="7" rx="0.5" stroke="#959595"
+                                    group-hover:stroke="#22ADB1" stroke-width="1.2" />
+                            </svg>
+
+                        </div>
+
+                        <svg class="absolute right-[5px] top-[26px] " width="9" height="9" viewBox="0 0 9 9" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <rect x="0.599976" y="0.600098" width="6" height="6" rx="0.5" stroke="#959595"
+                                stroke-width="1.8" />
+                        </svg>
+
+
+                    </div>
+                    <p class="text-[18px] font-medium group-hover:text-[#1BAAAE]">Real Estate</p>
+                    <div class="w-[171px] h-1 mb-[-1px] bg-[#E6E6E6] group-hover:bg-[#1BAAAE]"></div>
+                </div>
+                <div
+                    class="max-w-[171px] w-full flex flex-col group gap-[15px] justify-center items-center hover:bg-[rgba(27,170,174,0.1)] pt-[32px]">
+                    <div class="relative w-[54px] fill-[#959595] group-hover:fill-[#22ADB1]">
+                        <svg width="55" height="54" viewBox="0 0 55 54" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path class="group-hover:fill-[#1D5991]"
+                                d="M39.8731 36.294C39.7361 36.1538 39.6516 35.9705 39.6341 35.7753C39.6166 35.58 39.6671 35.3847 39.777 35.2223C40.6777 33.8286 41.342 32.2956 41.7432 30.6854L43.9143 31.7713C43.905 31.8734 43.8831 31.9728 43.8831 32.0774C43.8807 32.8869 44.1687 33.6704 44.6947 34.2857C45.2208 34.901 45.9501 35.3072 46.7502 35.4306C47.5502 35.554 48.368 35.3864 49.055 34.9582C49.742 34.53 50.2527 33.8697 50.4943 33.0971C50.7359 32.3245 50.6924 31.4908 50.3718 30.7475C50.0511 30.0042 49.4745 29.4005 48.7467 29.0461C48.0189 28.6917 47.1881 28.6101 46.4052 28.816C45.6223 29.022 44.9393 29.5019 44.4801 30.1685L42.0687 28.9628C42.2285 27.72 42.2362 26.4623 42.0914 25.2176C41.8194 22.9392 41.025 20.7543 39.7702 18.8333L41.6817 16.9219C43.2006 18.1361 45.1268 18.7225 47.0647 18.5608C49.0026 18.399 50.8049 17.5013 52.1016 16.0521C53.3982 14.6029 54.0906 12.7121 54.0366 10.7683C53.9827 8.82442 53.1864 6.97502 51.8113 5.59998C50.4363 4.22494 48.5869 3.42865 46.643 3.37467C44.6992 3.3207 42.8084 4.01314 41.3592 5.30976C39.91 6.60638 39.0123 8.40874 38.8505 10.3466C38.6888 12.2845 39.2752 14.2107 40.4894 15.7297L38.7686 17.4505C36.3275 14.4339 32.8212 12.4699 28.9738 11.9642C28.6028 11.9178 28.2327 11.89 27.8634 11.8697V10.0367C28.6582 9.83153 29.3508 9.34348 29.8115 8.66409C30.2722 7.98471 30.4693 7.16062 30.3659 6.3463C30.2625 5.53197 29.8656 4.78333 29.2497 4.24069C28.6338 3.69805 27.8411 3.39868 27.0202 3.39868C26.1993 3.39868 25.4067 3.69805 24.7907 4.24069C24.1748 4.78333 23.7779 5.53197 23.6745 6.3463C23.5711 7.16062 23.7682 7.98471 24.2289 8.66409C24.6896 9.34348 25.3823 9.83153 26.1771 10.0367V11.8706C22.738 12.0535 19.4651 13.4079 16.9025 15.7086L13.5518 12.3579C14.766 10.839 15.3525 8.91273 15.1907 6.97487C15.029 5.037 14.1313 3.23464 12.682 1.93802C11.2328 0.641401 9.34208 -0.0510409 7.39822 0.00293403C5.45437 0.0569089 3.60497 0.853202 2.22993 2.22825C0.854888 3.60329 0.0585952 5.45268 0.00462032 7.39654C-0.0493546 9.34039 0.643087 11.2311 1.93971 12.6804C3.23633 14.1296 5.03869 15.0273 6.97655 15.189C8.91442 15.3508 10.8407 14.7643 12.3596 13.5501L15.7094 16.9016C13.4091 19.4646 12.0545 22.7372 11.8706 26.1762H10.0376C9.83237 25.3814 9.34433 24.6888 8.66494 24.228C7.98555 23.7673 7.16146 23.5702 6.34714 23.6737C5.53282 23.7771 4.78417 24.174 4.24154 24.7899C3.6989 25.4058 3.39952 26.1985 3.39952 27.0194C3.39952 27.8402 3.6989 28.6329 4.24154 29.2488C4.78417 29.8648 5.53282 30.2616 6.34714 30.3651C7.16146 30.4685 7.98555 30.2714 8.66494 29.8107C9.34433 29.35 9.83237 28.6573 10.0376 27.8625H11.8714C11.8908 28.2318 11.9195 28.6019 11.9659 28.9729C12.305 31.6046 13.3397 34.0983 14.9632 36.197L12.3579 38.8023C10.839 37.5881 8.91273 37.0017 6.97487 37.1634C5.037 37.3252 3.23464 38.2229 1.93802 39.6721C0.641401 41.1213 -0.0510409 43.012 0.00293403 44.9559C0.0569089 46.8998 0.853202 48.7492 2.22825 50.1242C3.60329 51.4992 5.45268 52.2955 7.39654 52.3495C9.34039 52.4035 11.2311 51.711 12.6804 50.4144C14.1296 49.1178 15.0273 47.3154 15.189 45.3776C15.3508 43.4397 14.7643 41.5135 13.5501 39.9945L16.0644 37.4803C18.4861 40.0356 21.7235 41.6661 25.2184 42.0906C26.1542 42.199 27.0979 42.2218 28.0379 42.1589L28.6003 44.4084C27.9178 44.8432 27.4153 45.5097 27.185 46.2854C26.9548 47.0611 27.0122 47.8939 27.3469 48.6306C27.6815 49.3673 28.2709 49.9585 29.0066 50.2954C29.7423 50.6323 30.5748 50.6923 31.3512 50.4645C32.1277 50.2366 32.7957 49.7361 33.2326 49.055C33.6695 48.3739 33.8459 47.558 33.7293 46.7573C33.6127 45.9566 33.211 45.2249 32.598 44.6967C31.985 44.1684 31.2019 43.8793 30.3928 43.8823C30.3312 43.8823 30.2739 43.8974 30.2124 43.9008L29.7233 41.9456C31.6826 41.5944 33.5525 40.8569 35.224 39.7761C35.3862 39.6661 35.5814 39.6156 35.7766 39.6331C35.9717 39.6507 36.1548 39.7351 36.2948 39.8723L49.6831 53.2589C49.9178 53.494 50.1965 53.6805 50.5034 53.8077C50.8103 53.9348 51.1392 54.0002 51.4714 54C51.5397 54 51.608 54 51.6763 53.9916C52.0434 53.9613 52.3995 53.8514 52.7198 53.6695C53.0402 53.4876 53.3171 53.2382 53.5312 52.9385C53.8736 52.4335 54.0275 51.8241 53.9658 51.2171C53.9041 50.61 53.6309 50.044 53.194 49.6182L39.8731 36.294ZM47.2557 30.3919C47.5892 30.3919 47.9152 30.4908 48.1925 30.6761C48.4698 30.8614 48.686 31.1248 48.8136 31.4329C48.9412 31.7411 48.9746 32.0801 48.9096 32.4072C48.8445 32.7343 48.6839 33.0348 48.4481 33.2706C48.2122 33.5065 47.9118 33.6671 47.5847 33.7321C47.2576 33.7972 46.9185 33.7638 46.6104 33.6362C46.3022 33.5085 46.0389 33.2924 45.8536 33.0151C45.6683 32.7378 45.5694 32.4118 45.5694 32.0782C45.5694 31.631 45.7471 31.2021 46.0633 30.8858C46.3795 30.5696 46.8085 30.3919 47.2557 30.3919ZM46.4125 5.0976C47.5798 5.0976 48.7209 5.44375 49.6915 6.09227C50.6621 6.74079 51.4186 7.66256 51.8653 8.74101C52.312 9.81946 52.4289 11.0062 52.2011 12.151C51.9734 13.2959 51.4113 14.3476 50.5859 15.173C49.7605 15.9984 48.7088 16.5605 47.564 16.7882C46.4191 17.016 45.2324 16.8991 44.1539 16.4524C43.0755 16.0057 42.1537 15.2492 41.5052 14.2786C40.8567 13.308 40.5105 12.1669 40.5105 10.9996C40.5123 9.43485 41.1347 7.93469 42.2412 6.82823C43.3476 5.72178 44.8478 5.09938 46.4125 5.0976ZM7.62788 50.6274C6.46057 50.6274 5.31947 50.2813 4.34889 49.6328C3.37831 48.9842 2.62184 48.0625 2.17513 46.984C1.72842 45.9056 1.61154 44.7189 1.83927 43.574C2.067 42.4291 2.62911 41.3775 3.45452 40.5521C4.27993 39.7266 5.33157 39.1645 6.47645 38.9368C7.62133 38.7091 8.80803 38.826 9.88648 39.2727C10.9649 39.7194 11.8867 40.4758 12.5352 41.4464C13.1837 42.417 13.5299 43.5581 13.5299 44.7254C13.5281 46.2902 12.9057 47.7903 11.7993 48.8968C10.6928 50.0032 9.19264 50.6256 7.62788 50.6274ZM32.0791 47.2548C32.0791 47.5884 31.9802 47.9144 31.7949 48.1917C31.6096 48.469 31.3462 48.6851 31.0381 48.8128C30.73 48.9404 30.3909 48.9738 30.0638 48.9087C29.7367 48.8437 29.4362 48.6831 29.2004 48.4472C28.9646 48.2114 28.804 47.9109 28.7389 47.5838C28.6738 47.2567 28.7072 46.9177 28.8349 46.6095C28.9625 46.3014 29.1786 46.038 29.4559 45.8527C29.7332 45.6674 30.0593 45.5686 30.3928 45.5686C30.84 45.5686 31.2689 45.7462 31.5852 46.0625C31.9014 46.3787 32.0791 46.8076 32.0791 47.2548ZM25.3339 6.78389C25.3339 6.45037 25.4328 6.12435 25.6181 5.84704C25.8034 5.56973 26.0668 5.35359 26.3749 5.22596C26.683 5.09833 27.0221 5.06493 27.3492 5.13C27.6763 5.19507 27.9768 5.35567 28.2126 5.5915C28.4484 5.82733 28.609 6.1278 28.6741 6.45491C28.7392 6.78202 28.7058 7.12107 28.5781 7.4292C28.4505 7.73733 28.2344 8.0007 27.9571 8.18599C27.6798 8.37128 27.3537 8.47018 27.0202 8.47018C26.573 8.47018 26.1441 8.29252 25.8278 7.97628C25.5116 7.66004 25.3339 7.23112 25.3339 6.78389ZM7.62788 13.529C6.46057 13.529 5.31947 13.1829 4.34889 12.5344C3.37831 11.8859 2.62184 10.9641 2.17513 9.88564C1.72842 8.80719 1.61154 7.62049 1.83927 6.47561C2.067 5.33073 2.62911 4.27909 3.45452 3.45368C4.27993 2.62827 5.33157 2.06616 6.47645 1.83843C7.62133 1.61069 8.80803 1.72757 9.88648 2.17428C10.9649 2.62099 11.8867 3.37747 12.5352 4.34805C13.1837 5.31863 13.5299 6.45973 13.5299 7.62703C13.5281 9.1918 12.9057 10.692 11.7993 11.7984C10.6928 12.9049 9.19264 13.5273 7.62788 13.529ZM6.78473 28.7057C6.45122 28.7057 6.12519 28.6068 5.84788 28.4215C5.57057 28.2362 5.35443 27.9728 5.2268 27.6647C5.09917 27.3566 5.06578 27.0175 5.13084 26.6904C5.19591 26.3633 5.35651 26.0628 5.59234 25.827C5.82818 25.5911 6.12864 25.4305 6.45575 25.3655C6.78286 25.3004 7.12192 25.3338 7.43005 25.4614C7.73818 25.5891 8.00154 25.8052 8.18683 26.0825C8.37212 26.3598 8.47102 26.6859 8.47102 27.0194C8.47102 27.4666 8.29336 27.8955 7.97712 28.2118C7.66088 28.528 7.23196 28.7057 6.78473 28.7057ZM52.1636 51.9537C52.0925 52.0555 51.9998 52.1403 51.8921 52.2021C51.7844 52.2639 51.6643 52.3012 51.5405 52.3112C51.4185 52.3223 51.2955 52.3061 51.1804 52.2638C51.0654 52.2215 50.9611 52.1542 50.8753 52.0667L37.4887 38.6801C37.256 38.4458 36.9792 38.2599 36.6743 38.1331C36.3694 38.0063 36.0424 37.9412 35.7122 37.9415C35.2139 37.9437 34.7269 38.0901 34.31 38.363C31.6785 40.0687 28.5312 40.7954 25.4182 40.4161C22.9049 40.1151 20.5269 39.113 18.5561 37.5244C16.5853 35.9358 15.1012 33.8247 14.2736 31.4325C13.4459 29.0403 13.3079 26.4635 13.8755 23.9966C14.4431 21.5297 15.6933 19.2723 17.4832 17.4824C19.2732 15.6925 21.5306 14.4423 23.9975 13.8747C26.4644 13.3071 29.0412 13.445 31.4334 14.2727C33.8256 15.1004 35.9366 16.5845 37.5252 18.5552C39.1139 20.526 40.1159 22.904 40.4169 25.4174C40.7957 28.5308 40.0678 31.6782 38.3605 34.3092C38.0392 34.7947 37.8955 35.3764 37.9539 35.9557C38.0123 36.5349 38.2691 37.0762 38.6809 37.4879L52.0026 50.8095C52.1571 50.9525 52.2575 51.1445 52.2868 51.3529C52.3162 51.5614 52.2727 51.7736 52.1636 51.9537Z"
+                                fill="#959595" />
+                        </svg>
+                        <svg class="absolute top-[2px] left-[3px]" width="48" height="48" viewBox="0 0 48 48"
+                            fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path class="group-hover:fill-[#22ADB1]"
+                                d="M16.8629 27.8264V29.3322C16.8655 29.8131 17.0035 30.2836 17.261 30.6898C17.5185 31.096 17.8852 31.4214 18.319 31.629C19.9599 32.4539 21.771 32.8835 23.6076 32.8835C25.4442 32.8835 27.2554 32.4539 28.8963 31.629C29.3303 31.4216 29.6972 31.0962 29.9549 30.69C30.2126 30.2838 30.3506 29.8133 30.3532 29.3322V27.8264C30.3508 26.487 29.9502 25.1787 29.2022 24.0677C28.4542 22.9567 27.3927 22.0932 26.1527 21.5871C26.6842 20.9803 26.9783 20.2016 26.9806 19.3949C26.9806 18.5005 26.6253 17.6426 25.9928 17.0102C25.3603 16.3777 24.5025 16.0223 23.6081 16.0223C22.7136 16.0223 21.8558 16.3777 21.2233 17.0102C20.5908 17.6426 20.2355 18.5005 20.2355 19.3949C20.2378 20.2016 20.5319 20.9803 21.0634 21.5871C19.8234 22.0932 18.7619 22.9567 18.0139 24.0677C17.2659 25.1787 16.8653 26.487 16.8629 27.8264ZM21.9218 19.3949C21.9218 19.0614 22.0207 18.7354 22.206 18.4581C22.3912 18.1808 22.6546 17.9646 22.9627 17.837C23.2709 17.7094 23.6099 17.676 23.937 17.741C24.2641 17.8061 24.5646 17.9667 24.8004 18.2025C25.0363 18.4384 25.1969 18.7388 25.2619 19.0659C25.327 19.3931 25.2936 19.7321 25.166 20.0402C25.0384 20.3484 24.8222 20.6117 24.5449 20.797C24.2676 20.9823 23.9416 21.0812 23.6081 21.0812C23.1608 21.0812 22.7319 20.9036 22.4157 20.5873C22.0994 20.2711 21.9218 19.8422 21.9218 19.3949ZM23.6081 22.7675C24.9493 22.7688 26.2353 23.3023 27.1837 24.2507C28.1322 25.1991 28.6656 26.4851 28.6669 27.8264V29.3322C28.6653 29.4948 28.6179 29.6536 28.5302 29.7904C28.4425 29.9273 28.3181 30.0368 28.1712 30.1062C26.7584 30.8282 25.1946 31.2046 23.6081 31.2046C22.0215 31.2046 20.4577 30.8282 19.045 30.1062C18.898 30.0368 18.7736 29.9273 18.6859 29.7904C18.5982 29.6536 18.5508 29.4948 18.5492 29.3322V27.8264C18.5505 26.4851 19.0839 25.1991 20.0324 24.2507C20.9808 23.3023 22.2668 22.7688 23.6081 22.7675ZM40.164 12.9609C41.9887 13.6688 44.0121 13.6688 45.8367 12.9609C46.2416 12.8064 46.5902 12.5329 46.8364 12.1763C47.0827 11.8197 47.2151 11.3968 47.2161 10.9635C47.2136 10.2237 47.0158 9.49765 46.6427 8.85881C46.2697 8.21997 45.7345 7.69097 45.0914 7.32531C45.3502 6.94513 45.5004 6.50159 45.5259 6.0424C45.5514 5.58321 45.4513 5.12576 45.2362 4.71924C45.0212 4.31272 44.6994 3.97252 44.3054 3.73524C43.9115 3.49796 43.4603 3.37258 43.0004 3.37258C42.5405 3.37258 42.0893 3.49796 41.6953 3.73524C41.3014 3.97252 40.9796 4.31272 40.7645 4.71924C40.5495 5.12576 40.4493 5.58321 40.4748 6.0424C40.5004 6.50159 40.6506 6.94513 40.9094 7.32531C40.2663 7.69097 39.7311 8.21997 39.358 8.85881C38.9849 9.49765 38.7871 10.2237 38.7847 10.9635C38.7857 11.3968 38.9181 11.8197 39.1643 12.1763C39.4106 12.5329 39.7592 12.8064 40.164 12.9609ZM42.1572 5.90461C42.1572 5.73785 42.2067 5.57483 42.2993 5.43618C42.392 5.29753 42.5237 5.18946 42.6777 5.12564C42.8318 5.06183 43.0013 5.04513 43.1649 5.07766C43.3284 5.1102 43.4787 5.1905 43.5966 5.30841C43.7145 5.42633 43.7948 5.57656 43.8273 5.74012C43.8599 5.90367 43.8432 6.0732 43.7794 6.22726C43.7155 6.38133 43.6075 6.51301 43.4688 6.60566C43.3302 6.6983 43.1671 6.74775 43.0004 6.74775C42.7768 6.74775 42.5623 6.65892 42.4042 6.5008C42.2461 6.34268 42.1572 6.12822 42.1572 5.90461ZM43.0004 8.43404C43.6712 8.43404 44.3146 8.70053 44.789 9.1749C45.2633 9.64926 45.5298 10.2926 45.5298 10.9635C45.5305 11.0545 45.5034 11.1436 45.4522 11.2189C45.401 11.2943 45.3281 11.3522 45.2432 11.385C43.8023 11.9533 42.1994 11.9533 40.7585 11.385C40.6734 11.3523 40.6003 11.2944 40.5489 11.2191C40.4976 11.1438 40.4704 11.0546 40.471 10.9635C40.471 10.2926 40.7374 9.64926 41.2118 9.1749C41.6862 8.70053 42.3295 8.43404 43.0004 8.43404ZM6.30672 41.0511C6.5655 40.6709 6.71573 40.2274 6.74126 39.7682C6.76678 39.309 6.66664 38.8515 6.45159 38.445C6.23654 38.0385 5.91473 37.6983 5.52077 37.461C5.12681 37.2238 4.67562 37.0984 4.21572 37.0984C3.75583 37.0984 3.30464 37.2238 2.91068 37.461C2.51672 37.6983 2.19491 38.0385 1.97986 38.445C1.76481 38.8515 1.66466 39.309 1.69019 39.7682C1.71571 40.2274 1.86595 40.6709 2.12472 41.0511C1.48161 41.4168 0.94645 41.9458 0.573362 42.5846C0.200274 43.2234 0.00248681 43.9495 0 44.6893C0.00103422 45.1226 0.13341 45.5455 0.379665 45.9021C0.625921 46.2587 0.974488 46.5322 1.37939 46.6867C3.20402 47.3946 5.22743 47.3946 7.05206 46.6867C7.45696 46.5322 7.80553 46.2587 8.05178 45.9021C8.29804 45.5455 8.43041 45.1226 8.43145 44.6893C8.42896 43.9495 8.23117 43.2234 7.85809 42.5846C7.485 41.9458 6.94984 41.4168 6.30672 41.0511ZM3.37258 39.6304C3.37258 39.4636 3.42203 39.3006 3.51467 39.162C3.60732 39.0233 3.739 38.9153 3.89307 38.8514C4.04713 38.7876 4.21666 38.7709 4.38021 38.8035C4.54377 38.836 4.694 38.9163 4.81192 39.0342C4.92983 39.1521 5.01014 39.3024 5.04267 39.4659C5.0752 39.6295 5.0585 39.799 4.99469 39.9531C4.93087 40.1071 4.8228 40.2388 4.68415 40.3315C4.5455 40.4241 4.38248 40.4735 4.21572 40.4735C3.99211 40.4735 3.77765 40.3847 3.61953 40.2266C3.46141 40.0685 3.37258 39.854 3.37258 39.6304ZM6.45849 45.1108C5.0176 45.6791 3.41469 45.6791 1.9738 45.1108C1.88872 45.0781 1.81562 45.0202 1.76426 44.9449C1.71289 44.8696 1.6857 44.7804 1.68629 44.6893C1.68629 44.0184 1.95278 43.375 2.42714 42.9007C2.9015 42.4263 3.54488 42.1598 4.21572 42.1598C4.88657 42.1598 5.52994 42.4263 6.0043 42.9007C6.47867 43.375 6.74516 44.0184 6.74516 44.6893C6.74582 44.7803 6.71874 44.8694 6.66754 44.9447C6.61633 45.02 6.54342 45.078 6.45849 45.1108ZM6.30672 3.95273C6.5655 3.57255 6.71573 3.12901 6.74126 2.66982C6.76678 2.21064 6.66664 1.75318 6.45159 1.34666C6.23654 0.940141 5.91473 0.599944 5.52077 0.362664C5.12681 0.125384 4.67562 0 4.21572 0C3.75583 0 3.30464 0.125384 2.91068 0.362664C2.51672 0.599944 2.19491 0.940141 1.97986 1.34666C1.76481 1.75318 1.66466 2.21064 1.69019 2.66982C1.71571 3.12901 1.86595 3.57255 2.12472 3.95273C1.48161 4.31839 0.94645 4.84739 0.573362 5.48623C0.200274 6.12507 0.00248681 6.8511 0 7.5909C0.00103422 8.02425 0.13341 8.44711 0.379665 8.8037C0.625921 9.16029 0.974488 9.43386 1.37939 9.58831C3.20402 10.2963 5.22743 10.2963 7.05206 9.58831C7.45696 9.43386 7.80553 9.16029 8.05178 8.8037C8.29804 8.44711 8.43041 8.02425 8.43145 7.5909C8.42896 6.8511 8.23117 6.12507 7.85809 5.48623C7.485 4.84739 6.94984 4.31839 6.30672 3.95273ZM3.37258 2.53203C3.37258 2.36527 3.42203 2.20226 3.51467 2.0636C3.60732 1.92495 3.739 1.81688 3.89307 1.75306C4.04713 1.68925 4.21666 1.67255 4.38021 1.70508C4.54377 1.73762 4.694 1.81792 4.81192 1.93583C4.92983 2.05375 5.01014 2.20398 5.04267 2.36754C5.0752 2.53109 5.0585 2.70062 4.99469 2.85469C4.93087 3.00875 4.8228 3.14043 4.68415 3.23308C4.5455 3.32572 4.38248 3.37517 4.21572 3.37517C3.99211 3.37517 3.77765 3.28634 3.61953 3.12822C3.46141 2.9701 3.37258 2.75564 3.37258 2.53203ZM6.45849 8.01247C5.0176 8.58073 3.41469 8.58073 1.9738 8.01247C1.88872 7.97974 1.81562 7.92186 1.76426 7.84655C1.71289 7.77123 1.6857 7.68206 1.68629 7.5909C1.68629 6.92005 1.95278 6.27668 2.42714 5.80232C2.9015 5.32796 3.54488 5.06146 4.21572 5.06146C4.88657 5.06146 5.52994 5.32796 6.0043 5.80232C6.47867 6.27668 6.74516 6.92005 6.74516 7.5909C6.74582 7.68196 6.71874 7.77106 6.66754 7.84637C6.61633 7.92167 6.54342 7.97961 6.45849 8.01247Z"
+                                fill="#959595" />
+                        </svg>
+
+                    </div>
+                    <p class="text-[18px] font-medium group-hover:text-[#1BAAAE]">Recruitment</p>
+                    <div class="w-[171px] h-1  bg-[#E6E6E6] group-hover:bg-[#1BAAAE]"></div>
+                </div>
+                <div
+                    class="max-w-[171px] w-full flex flex-col group gap-[15px] h-[147px] justify-center items-center hover:bg-[rgba(27,170,174,0.1)] pt-[32px]">
+                    <div class="relative w-[54px] fill-[#959595] group-hover:fill-[#22ADB1]">
+                        <svg width="32" height="33" viewBox="0 0 32 33" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path class="group-hover:fill-[#1D5991]"
+                                d="M4.42623 0H2.65574C2.42096 0 2.19579 0.0932669 2.02977 0.259283C1.86376 0.425298 1.77049 0.650464 1.77049 0.885246C1.77049 1.12003 1.86376 1.34519 2.02977 1.51121C2.19579 1.67723 2.42096 1.77049 2.65574 1.77049H4.42623C4.66101 1.77049 4.88618 1.67723 5.05219 1.51121C5.21821 1.34519 5.31147 1.12003 5.31147 0.885246C5.31147 0.650464 5.21821 0.425298 5.05219 0.259283C4.88618 0.0932669 4.66101 0 4.42623 0ZM4.42623 3.54098H0.885246C0.650464 3.54098 0.425298 3.63425 0.259283 3.80027C0.0932669 3.96628 0 4.19145 0 4.42623C0 4.66101 0.0932669 4.88618 0.259283 5.05219C0.425298 5.21821 0.650464 5.31147 0.885246 5.31147H4.42623C4.66101 5.31147 4.88618 5.21821 5.05219 5.05219C5.21821 4.88618 5.31147 4.66101 5.31147 4.42623C5.31147 4.19145 5.21821 3.96628 5.05219 3.80027C4.88618 3.63425 4.66101 3.54098 4.42623 3.54098ZM4.42623 7.08197H0.885246C0.650464 7.08197 0.425298 7.17523 0.259283 7.34125C0.0932669 7.50726 0 7.73243 0 7.96721C0 8.20199 0.0932669 8.42716 0.259283 8.59318C0.425298 8.75919 0.650464 8.85246 0.885246 8.85246H4.42623C4.66101 8.85246 4.88618 8.75919 5.05219 8.59318C5.21821 8.42716 5.31147 8.20199 5.31147 7.96721C5.31147 7.73243 5.21821 7.50726 5.05219 7.34125C4.88618 7.17523 4.66101 7.08197 4.42623 7.08197ZM26.6636 12.1279C26.6055 12.0267 26.528 11.938 26.4356 11.8668C26.3432 11.7956 26.2377 11.7433 26.125 11.7129C26.0124 11.6825 25.8949 11.6746 25.7792 11.6896C25.6636 11.7046 25.552 11.7422 25.4508 11.8003C25.3497 11.8585 25.261 11.9359 25.1898 12.0283C25.1186 12.1207 25.0663 12.2263 25.0359 12.3389C25.0055 12.4515 24.9975 12.569 25.0125 12.6847C25.0275 12.8004 25.0652 12.912 25.1233 13.0131L29.0272 19.7675L14.8633 25.079H14.7305L12.4289 26.4069L10.8974 27.2921C10.6958 27.4087 10.4731 27.4843 10.2422 27.5147C10.0113 27.5451 9.77671 27.5296 9.5518 27.4692C9.09997 27.3471 8.71485 27.0511 8.48065 26.6459L6.71016 23.5829C6.50187 23.1822 6.4546 22.717 6.57802 22.2826C6.70144 21.8481 6.98623 21.4773 7.3741 21.2459L10.437 19.4754L12.6502 23.3085C12.7282 23.4436 12.8405 23.5557 12.9757 23.6334C13.111 23.7112 13.2643 23.7518 13.4203 23.7511C13.576 23.7518 13.7291 23.7113 13.8642 23.6339C13.9992 23.5564 14.1115 23.4447 14.1896 23.31C14.2677 23.1754 14.3089 23.0225 14.3091 22.8668C14.3092 22.7111 14.2683 22.5581 14.1905 22.4233L11.9066 18.4751L23.0164 9.31279L23.3793 9.94131C23.4375 10.0424 23.5149 10.1311 23.6074 10.2023C23.6998 10.2735 23.8053 10.3258 23.9179 10.3563C24.0305 10.3867 24.148 10.3946 24.2637 10.3796C24.3794 10.3646 24.491 10.327 24.5921 10.2689C24.6933 10.2107 24.782 10.1332 24.8532 10.0408C24.9244 9.94844 24.9767 9.84291 25.0071 9.73029C25.0375 9.61768 25.0454 9.50017 25.0304 9.38449C25.0154 9.2688 24.9778 9.1572 24.9197 9.05606L24.0344 7.52459C23.9695 7.41368 23.8813 7.31822 23.7758 7.24484C23.6703 7.17146 23.5502 7.12192 23.4236 7.09967C23.2964 7.07569 23.1654 7.07991 23.04 7.11203C22.9146 7.14415 22.7977 7.20339 22.6977 7.28557L10.3043 17.5013L6.53311 19.679C5.85635 20.0732 5.32937 20.6806 5.03464 21.4062C4.73991 22.1319 4.69406 22.9347 4.90426 23.6892L4.01902 24.1938C3.5629 24.4557 3.19483 24.8472 2.96147 25.3185C2.72812 25.7899 2.63999 26.32 2.70827 26.8415C2.77654 27.363 2.99814 27.8525 3.34496 28.248C3.69179 28.6434 4.14822 28.9269 4.65639 29.0626C4.88168 29.1223 5.11383 29.1521 5.34688 29.1511C5.81259 29.1492 6.26993 29.0273 6.67475 28.797L7.56 28.2925C7.98525 28.7318 8.52005 29.0496 9.10918 29.2131C9.41169 29.2977 9.72458 29.3395 10.0387 29.337C10.6609 29.3385 11.2722 29.1734 11.8092 28.859L12.5793 28.4164L14.3498 31.4882C14.7017 32.0965 15.2803 32.5406 15.959 32.7231C16.6376 32.9056 17.3609 32.8117 17.9705 32.462C18.2729 32.2877 18.538 32.0556 18.7506 31.7788C18.9632 31.5021 19.1192 31.1861 19.2097 30.849C19.3001 30.512 19.3232 30.1604 19.2777 29.8143C19.2321 29.4683 19.1188 29.1347 18.9443 28.8325L17.3331 26.0262L30.6118 21.0423C30.7322 20.997 30.8413 20.9261 30.9315 20.8343C31.0217 20.7426 31.0909 20.6323 31.1341 20.5111C31.1772 20.3914 31.1939 20.2638 31.1833 20.137C31.1726 20.0102 31.1347 19.8872 31.0721 19.7764L26.6636 12.1279ZM5.7541 27.2567C5.65329 27.315 5.54197 27.3528 5.42652 27.368C5.31108 27.3832 5.19376 27.3755 5.08131 27.3452C4.85451 27.2863 4.66032 27.1399 4.54131 26.938C4.48303 26.8372 4.44521 26.7259 4.43002 26.6105C4.41483 26.495 4.42257 26.3777 4.45279 26.2652C4.48301 26.1522 4.53534 26.0463 4.60676 25.9536C4.67817 25.8609 4.76725 25.7833 4.86885 25.7252L5.63902 25.2826L6.52426 26.8141L5.7541 27.2567ZM17.4039 29.7354C17.4622 29.8362 17.5 29.9475 17.5152 30.063C17.5304 30.1784 17.5227 30.2957 17.4925 30.4082C17.4293 30.6332 17.2798 30.8242 17.0764 30.9393C16.8742 31.0555 16.6343 31.0872 16.4089 31.0275C16.1835 30.9678 15.9907 30.8216 15.8725 30.6207L14.102 27.5488L15.5715 26.7079H15.6423L17.4039 29.7354Z"
+                                fill="#959595" />
+                        </svg>
+                        <svg class="absolute top-[-12px] left-[-3px]" width="42" height="27" viewBox="0 0 42 27"
+                            fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path class="group-hover:fill-[#22ADB1]"
+                                d="M22.1311 15.9344C23.7069 15.9344 25.2473 15.4672 26.5575 14.5917C27.8677 13.7163 28.8889 12.472 29.4919 11.0161C30.0949 9.56032 30.2527 7.95838 29.9453 6.41289C29.6379 4.8674 28.879 3.44778 27.7648 2.33355C26.6506 1.21931 25.231 0.460508 23.6855 0.153091C22.14 -0.154325 20.538 0.00345206 19.0822 0.606472C17.6264 1.20949 16.3821 2.23067 15.5066 3.54087C14.6312 4.85107 14.1639 6.39145 14.1639 7.96722C14.1639 10.0803 15.0033 12.1067 16.4975 13.6009C17.9916 15.095 20.0181 15.9344 22.1311 15.9344ZM22.1311 1.7705C23.3567 1.7705 24.5548 2.13393 25.5739 2.81483C26.5929 3.49574 27.3872 4.46353 27.8562 5.59583C28.3252 6.72814 28.4479 7.97409 28.2088 9.17614C27.9697 10.3782 27.3795 11.4823 26.5129 12.349C25.6463 13.2156 24.5421 13.8058 23.3401 14.0449C22.138 14.284 20.8921 14.1613 19.7598 13.6922C18.6275 13.2232 17.6597 12.429 16.9788 11.4099C16.2979 10.3909 15.9344 9.19281 15.9344 7.96722C15.9344 6.32374 16.5873 4.74758 17.7494 3.58547C18.9115 2.42336 20.4877 1.7705 22.1311 1.7705ZM30.9836 19.4754C31.121 19.4754 31.2566 19.4434 31.3795 19.382C31.5024 19.3205 31.6093 19.2313 31.6918 19.1213L34.3475 15.5803C34.4884 15.3925 34.5489 15.1564 34.5157 14.924C34.4825 14.6916 34.3583 14.4819 34.1705 14.341C33.9827 14.2001 33.7466 14.1396 33.5141 14.1728C33.2817 14.206 33.072 14.3302 32.9311 14.518L30.2754 18.059C30.1345 18.2468 30.0741 18.4829 30.1073 18.7154C30.1405 18.9478 30.2646 19.1575 30.4525 19.2984C30.6057 19.4133 30.7921 19.4754 30.9836 19.4754ZM32.9311 22.6623C33.0136 22.7722 33.1205 22.8615 33.2434 22.9229C33.3664 22.9844 33.5019 23.0164 33.6393 23.0164C33.8309 23.0164 34.0173 22.9543 34.1705 22.8393L37.7115 20.1836C37.8993 20.0427 38.0235 19.833 38.0567 19.6006C38.0899 19.3682 38.0294 19.1321 37.8885 18.9443C37.7477 18.7564 37.5379 18.6323 37.3055 18.5991C37.0731 18.5659 36.837 18.6263 36.6492 18.7672L33.1082 21.423C32.9204 21.5638 32.7962 21.7735 32.763 22.006C32.7298 22.2384 32.7903 22.4745 32.9311 22.6623ZM41.6066 24.6098C41.5855 24.4925 41.541 24.3806 41.4756 24.2808C41.4103 24.1811 41.3255 24.0956 41.2262 24.0295C41.127 23.9633 41.0155 23.9179 40.8983 23.896C40.7811 23.874 40.6607 23.8759 40.5443 23.9016L36.118 24.7869C36.0018 24.7985 35.889 24.8329 35.786 24.8882C35.683 24.9434 35.592 25.0183 35.518 25.1088C35.3686 25.2914 35.2978 25.5259 35.3213 25.7607C35.3448 25.9954 35.4606 26.2113 35.6432 26.3607C35.8258 26.5101 36.0603 26.5809 36.2951 26.5574H36.4721L40.8984 25.6721C41.0157 25.6511 41.1276 25.6066 41.2273 25.5412C41.3271 25.4759 41.4126 25.391 41.4787 25.2918C41.5449 25.1926 41.5903 25.0811 41.6122 24.9639C41.6342 24.8467 41.6323 24.7263 41.6066 24.6098ZM0.885246 24.7869H11.5082C11.743 24.7869 11.9681 24.6936 12.1342 24.5276C12.3002 24.3616 12.3934 24.1364 12.3934 23.9016V9.73771C12.3934 9.50293 12.3002 9.27776 12.1342 9.11175C11.9681 8.94573 11.743 8.85246 11.5082 8.85246H0.885246C0.650464 8.85246 0.425298 8.94573 0.259282 9.11175C0.0932667 9.27776 0 9.50293 0 9.73771V23.9016C0 24.1364 0.0932667 24.3616 0.259282 24.5276C0.425298 24.6936 0.650464 24.7869 0.885246 24.7869ZM1.77049 10.623H10.6229V23.0164H1.77049V10.623Z"
+                                fill="#959595" />
+                        </svg>
+                        <svg class="absolute  right-[3px] top-[-10px]" width="16" height="39" viewBox="0 0 16 39"
+                            fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path class="group-hover:fill-[#1BAAAE]"
+                                d="M13.2787 0H2.65574C1.95139 0 1.2759 0.2798 0.777849 0.777848C0.279801 1.27589 0 1.95139 0 2.65574V4.42623C0 4.66101 0.093266 4.88618 0.259282 5.05219C0.425298 5.21821 0.650464 5.31148 0.885246 5.31148C1.12003 5.31148 1.34519 5.21821 1.51121 5.05219C1.67723 4.88618 1.77049 4.66101 1.77049 4.42623V2.65574C1.77049 2.42096 1.86376 2.19579 2.02977 2.02977C2.19579 1.86376 2.42096 1.77049 2.65574 1.77049H13.2787C13.5135 1.77049 13.7386 1.86376 13.9047 2.02977C14.0707 2.19579 14.1639 2.42096 14.1639 2.65574V13.2787C14.1639 13.5135 14.0707 13.7386 13.9047 13.9047C13.7386 14.0707 13.5135 14.1639 13.2787 14.1639H2.65574C2.42096 14.1639 2.19579 14.0707 2.02977 13.9047C1.86376 13.7386 1.77049 13.5135 1.77049 13.2787V7.96721C1.77049 7.73243 1.67723 7.50727 1.51121 7.34125C1.34519 7.17523 1.12003 7.08197 0.885246 7.08197C0.650464 7.08197 0.425298 7.17523 0.259282 7.34125C0.093266 7.50727 0 7.73243 0 7.96721V13.2787C0 13.983 0.279801 14.6585 0.777849 15.1566C1.2759 15.6546 1.95139 15.9344 2.65574 15.9344H13.2787C13.983 15.9344 14.6585 15.6546 15.1566 15.1566C15.6546 14.6585 15.9344 13.983 15.9344 13.2787V2.65574C15.9344 1.95139 15.6546 1.27589 15.1566 0.777848C14.6585 0.2798 13.983 0 13.2787 0ZM4.42623 35.4098C4.42623 36.1102 4.6339 36.7948 5.02299 37.3771C5.41208 37.9594 5.96511 38.4133 6.61214 38.6813C7.25917 38.9493 7.97114 39.0194 8.65802 38.8828C9.34491 38.7462 9.97585 38.4089 10.4711 37.9137C10.9663 37.4185 11.3035 36.7875 11.4402 36.1006C11.5768 35.4138 11.5067 34.7018 11.2387 34.0548C10.9706 33.4077 10.5168 32.8547 9.93448 32.4656C9.35217 32.0765 8.66755 31.8689 7.96721 31.8689C7.02809 31.8689 6.12742 32.2419 5.46336 32.906C4.7993 33.57 4.42623 34.4707 4.42623 35.4098ZM9.7377 35.4098C9.7377 35.76 9.63387 36.1023 9.43932 36.3935C9.24478 36.6846 8.96826 36.9116 8.64475 37.0456C8.32123 37.1796 7.96525 37.2146 7.62181 37.1463C7.27836 37.078 6.96289 36.9094 6.71528 36.6618C6.46768 36.4142 6.29906 36.0987 6.23074 35.7552C6.16243 35.4118 6.19749 35.0558 6.33149 34.7323C6.4655 34.4088 6.69242 34.1323 6.98358 33.9377C7.27474 33.7432 7.61704 33.6393 7.96721 33.6393C8.43678 33.6393 8.88711 33.8259 9.21914 34.1579C9.55117 34.4899 9.7377 34.9403 9.7377 35.4098Z"
+                                fill="#959595" />
+                        </svg>
+                        <svg class="absolute left-[17px]  bottom-[-1px]" width="34" height="40" viewBox="0 0 34 40"
+                            fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path class="group-hover:fill-[#1D5991]"
+                                d="M30.9836 23.899H20.3607C19.6563 23.899 18.9808 24.1788 18.4828 24.6768C17.9847 25.1749 17.7049 25.8504 17.7049 26.5547V37.1776C17.7049 37.882 17.9847 38.5575 18.4828 39.0555C18.9808 39.5536 19.6563 39.8334 20.3607 39.8334H30.9836C31.688 39.8334 32.3634 39.5536 32.8615 39.0555C33.3595 38.5575 33.6393 37.882 33.6393 37.1776V35.4072C33.6393 35.1724 33.5461 34.9472 33.3801 34.7812C33.214 34.6152 32.9889 34.5219 32.7541 34.5219C32.5193 34.5219 32.2942 34.6152 32.1281 34.7812C31.9621 34.9472 31.8689 35.1724 31.8689 35.4072V37.1776C31.8689 37.4124 31.7756 37.6376 31.6096 37.8036C31.4436 37.9696 31.2184 38.0629 30.9836 38.0629H20.3607C20.1259 38.0629 19.9007 37.9696 19.7347 37.8036C19.5687 37.6376 19.4754 37.4124 19.4754 37.1776V26.5547C19.4754 26.3199 19.5687 26.0947 19.7347 25.9287C19.9007 25.7627 20.1259 25.6695 20.3607 25.6695H30.9836C31.2184 25.6695 31.4436 25.7627 31.6096 25.9287C31.7756 26.0947 31.8689 26.3199 31.8689 26.5547V31.8662C31.8689 32.101 31.9621 32.3261 32.1281 32.4921C32.2942 32.6582 32.5193 32.7514 32.7541 32.7514C32.9889 32.7514 33.214 32.6582 33.3801 32.4921C33.5461 32.3261 33.6393 32.101 33.6393 31.8662V26.5547C33.6393 25.8504 33.3595 25.1749 32.8615 24.6768C32.3634 24.1788 31.688 23.899 30.9836 23.899ZM0.416067 6.9465C0.556946 7.03381 0.719507 7.07982 0.885248 7.07929C1.02383 7.07846 1.16027 7.0451 1.28361 6.98191L6.59508 4.32617C6.74009 4.25189 6.86178 4.13902 6.94675 4.00001C7.03173 3.861 7.07669 3.70123 7.07669 3.5383C7.07669 3.37538 7.03173 3.21561 6.94675 3.0766C6.86178 2.93759 6.74009 2.82472 6.59508 2.75044L1.28361 0.0946983C1.14885 0.0267912 0.998965 -0.0055399 0.848194 0.000775766C0.697423 0.00709144 0.55077 0.051844 0.42216 0.130783C0.293551 0.209723 0.187255 0.320229 0.113369 0.451806C0.0394829 0.583383 0.000458444 0.731664 1.77293e-06 0.882567V6.19404C-0.000299279 6.34448 0.0377444 6.49252 0.110543 6.62418C0.183341 6.75584 0.288491 6.86677 0.416067 6.9465ZM1.77049 2.31667L4.21377 3.5383L1.77049 4.75994V2.31667Z"
+                                fill="#959595" />
+                        </svg>
+                        <svg class="absolute bottom-[-10px] right-[8px]" width="49" height="50" viewBox="0 0 49 50"
+                            fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path class="group-hover:fill-[#1D5991]"
+                                d="M30.9836 42.4918H29.2131V33.8164C29.2131 33.5816 29.1198 33.3564 28.9538 33.1904C28.7878 33.0244 28.5626 32.9311 28.3279 32.9311C28.0931 32.9311 27.8679 33.0244 27.7019 33.1904C27.5359 33.3564 27.4426 33.5816 27.4426 33.8164V42.4918H4.42623V24.7869H11.7915C12.0263 24.7869 12.2514 24.6936 12.4174 24.5276C12.5835 24.3616 12.6767 24.1364 12.6767 23.9016C12.6767 23.6669 12.5835 23.4417 12.4174 23.2757C12.2514 23.1097 12.0263 23.0164 11.7915 23.0164H3.54098C3.3062 23.0164 3.08104 23.1097 2.91502 23.2757C2.749 23.4417 2.65574 23.6669 2.65574 23.9016V42.4918H0.885246C0.650464 42.4918 0.425298 42.5851 0.259282 42.7511C0.0932667 42.9171 0 43.1423 0 43.377V45.1475C0 46.3214 0.466334 47.4473 1.29641 48.2774C2.12649 49.1074 3.25232 49.5738 4.42623 49.5738H27.4426C28.6165 49.5738 29.7424 49.1074 30.5724 48.2774C31.4025 47.4473 31.8689 46.3214 31.8689 45.1475V43.377C31.8689 43.1423 31.7756 42.9171 31.6096 42.7511C31.4436 42.5851 31.2184 42.4918 30.9836 42.4918ZM30.0984 45.1475C30.0984 45.8519 29.8186 46.5274 29.3205 47.0254C28.8225 47.5235 28.147 47.8033 27.4426 47.8033H25.6721V46.918C25.6721 46.6833 25.5789 46.4581 25.4128 46.2921C25.2468 46.126 25.0217 46.0328 24.7869 46.0328C24.5521 46.0328 24.3269 46.126 24.1609 46.2921C23.9949 46.4581 23.9016 46.6833 23.9016 46.918V47.8033H7.96721V46.918C7.96721 46.6833 7.87395 46.4581 7.70793 46.2921C7.54191 46.126 7.31675 46.0328 7.08197 46.0328C6.84719 46.0328 6.62202 46.126 6.456 46.2921C6.28999 46.4581 6.19672 46.6833 6.19672 46.918V47.8033H4.42623C3.72188 47.8033 3.04639 47.5235 2.54834 47.0254C2.05029 46.5274 1.77049 45.8519 1.77049 45.1475V44.2623H30.0984V45.1475ZM46.0328 1.77049H47.8033C48.0381 1.77049 48.2632 1.67722 48.4292 1.51121C48.5953 1.34519 48.6885 1.12003 48.6885 0.885246C48.6885 0.650464 48.5953 0.425298 48.4292 0.259283C48.2632 0.0932669 48.0381 0 47.8033 0H46.0328C45.3284 0 44.6529 0.2798 44.1549 0.777848C43.6568 1.27589 43.377 1.95139 43.377 2.65574V3.54098H42.4918C42.257 3.54098 42.0319 3.63425 41.8658 3.80027C41.6998 3.96628 41.6066 4.19145 41.6066 4.42623C41.6066 4.66101 41.6998 4.88618 41.8658 5.05219C42.0319 5.21821 42.257 5.31148 42.4918 5.31148H43.377V7.96721C43.377 8.20199 43.4703 8.42716 43.6363 8.59318C43.8023 8.75919 44.0275 8.85246 44.2623 8.85246C44.4971 8.85246 44.7222 8.75919 44.8883 8.59318C45.0543 8.42716 45.1475 8.20199 45.1475 7.96721V5.31148H46.0328C46.2676 5.31148 46.4927 5.21821 46.6587 5.05219C46.8248 4.88618 46.918 4.66101 46.918 4.42623C46.918 4.19145 46.8248 3.96628 46.6587 3.80027C46.4927 3.63425 46.2676 3.54098 46.0328 3.54098H45.1475V2.65574C45.1475 2.42096 45.2408 2.19579 45.4068 2.02977C45.5728 1.86376 45.798 1.77049 46.0328 1.77049Z"
+                                fill="#959595" />
+                        </svg>
+                    </div>
+                    <p class="text-[18px] font-medium group-hover:text-[#1BAAAE]">Sales & Marketing</p>
+                    <div class="w-[171px] h-1  bg-[#E6E6E6] mb-[-20px]  group-hover:bg-[#1BAAAE]"></div>
+                </div>
+                <div
+                    class="max-w-[171px] w-full flex flex-col group gap-[15px] justify-center items-center hover:bg-[rgba(27,170,174,0.1)] pt-[32px]">
+                    <div class="relative w-[54px] fill-[#959595] group-hover:fill-[#22ADB1]">
+                        <svg width="54" height="54" viewBox="0 0 54 54" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path class="group-hover:fill-[#1D5991]"
+                                d="M54.0083 29.6963C54.0083 27.7105 52.3935 26.0957 50.4078 26.0957V15.7009C50.4078 7.2864 44.0105 0.394036 35.8453 0.0087764C35.3524 -0.00292547 34.8593 -0.00292547 34.3664 0.0087764C26.2003 0.394036 19.8031 7.2864 19.8031 15.7009V26.0957C17.8173 26.0957 16.2025 27.7105 16.2025 29.6963C16.2034 30.4047 16.4128 31.0972 16.8047 31.6874C17.1965 32.2776 17.7535 32.7393 18.406 33.0151C17.7148 33.6055 17.1599 34.3389 16.7795 35.1645C16.3991 35.9901 16.2022 36.8884 16.2025 37.7975C16.2022 38.8507 16.4659 39.8871 16.9694 40.8121C17.0459 41.1748 17.2746 42.0651 17.811 43.1101L16.9469 47.1751L13.5453 40.3719L14.1817 37.1899C14.278 36.7048 14.2126 36.2014 13.9953 35.757C13.7781 35.3127 13.4211 34.9518 12.9791 34.7298C12.5556 34.5178 12.0761 34.4446 11.6087 34.5205C11.1412 34.5965 10.7096 34.8177 10.375 35.1529L9.68549 35.8424L3.63476 33.4228C2.81833 33.0952 1.89389 33.1951 1.16478 33.6893C0.435667 34.1834 0 35.0017 0 35.882C0.000534801 36.349 0.124227 36.8076 0.358599 37.2116C0.59297 37.6155 0.92973 37.9505 1.33491 38.1828L6.43599 41.0974L9.93573 53.3465C10.0464 53.7336 10.4002 54 10.8017 54H53.1082C53.2418 54.0002 53.3738 53.9706 53.4946 53.9134C53.6154 53.8562 53.7219 53.7728 53.8064 53.6693C53.8909 53.5657 53.9512 53.4447 53.983 53.3149C54.0149 53.1851 54.0173 53.0498 53.9903 52.9189L52.0316 43.418C52.5254 42.6428 52.9164 41.8068 53.1946 40.9309L53.2477 40.7581C53.3197 40.5204 53.4061 40.2864 53.4934 40.0514C53.7347 39.397 54.0083 38.6562 54.0083 37.7975C54.0083 35.8865 53.1532 34.1717 51.8048 33.0151C52.4574 32.7393 53.0143 32.2776 53.4062 31.6874C53.798 31.0972 54.0075 30.4047 54.0083 29.6963ZM11.4804 52.1997L8.06614 40.2513C8.00134 40.0255 7.85123 39.8337 7.64758 39.7166L2.22784 36.6201C2.09808 36.5454 1.99027 36.4379 1.91522 36.3083C1.84017 36.1788 1.80053 36.0317 1.80028 35.882C1.80028 35.5958 1.9362 35.3383 2.17384 35.1781C2.41147 35.0179 2.70042 34.9855 2.96596 35.0926L9.56668 37.7336C9.90063 37.8659 10.2832 37.7894 10.5379 37.5338L11.6469 36.4248C11.7164 36.3566 11.8058 36.3123 11.9022 36.2985C11.9986 36.2846 12.0969 36.3019 12.1828 36.3478C12.2687 36.3937 12.3376 36.4659 12.3797 36.5537C12.4217 36.6415 12.4346 36.7405 12.4165 36.8362L11.7198 40.3215C11.6802 40.5177 11.7081 40.7212 11.7972 40.9012L17.4465 52.1997H11.4804ZM18.2386 49.7576L20.1046 40.9768C20.1109 40.9462 20.1163 40.9156 20.1199 40.8832C20.1577 40.5213 20.4079 40.2198 20.7014 40.1289L26.3642 38.8093L27.7351 43.4531C27.8018 43.6796 27.955 43.8708 28.1614 43.9855C28.3678 44.1001 28.6111 44.1291 28.8386 44.0661L34.2053 42.5808V52.1997H24.3037V48.5992H22.5035V52.1997H19.4592L18.2386 49.7576ZM29.755 38.0198C29.7964 38.2071 29.8971 38.376 30.0421 38.5014L33.1665 41.0011L29.2104 42.0957L28.1203 38.4006L29.755 38.0198ZM26.104 17.9944H32.4914C34.974 17.9944 37.128 16.3121 37.7239 13.9312L38.7015 10.4981L39.8518 14.5847C40.0902 15.5398 40.6359 16.39 41.4049 17.0045C42.1739 17.6189 43.1236 17.9636 44.1077 17.9854V22.4951C44.1077 27.4585 40.0697 31.4965 35.1063 31.4965C30.1429 31.4965 26.1049 27.4585 26.1049 22.4951L26.104 17.9944ZM40.1687 38.5005C40.3115 38.3776 40.4115 38.2124 40.454 38.0288L42.0194 38.4087L40.6494 42.0957L37.0155 41.0218L40.1687 38.5005ZM35.1054 33.2968C36.3692 33.2968 37.5781 33.0673 38.706 32.6667V37.3654L35.1054 40.2459L31.5049 37.3654V32.6667C32.6327 33.0673 33.8416 33.2968 35.1054 33.2968ZM47.7074 52.1997V48.5992H45.9071V52.1997H36.0056V42.6024L40.9455 44.0616C41.1642 44.1265 41.3994 44.1059 41.6034 44.004C41.8075 43.902 41.9652 43.7263 42.0446 43.5125L43.7809 38.8381L49.0423 40.1163C49.3915 40.2207 49.6418 40.5222 49.6931 40.9714L52.0037 52.1997H47.7074ZM50.4078 31.4965H47.7074C47.4686 31.4965 47.2397 31.5914 47.0709 31.7602C46.9021 31.929 46.8072 32.1579 46.8072 32.3967C46.8072 32.6354 46.9021 32.8644 47.0709 33.0332C47.2397 33.202 47.4686 33.2968 47.7074 33.2968C50.189 33.2968 52.208 35.3158 52.208 37.7975C52.208 38.3349 52.0118 38.8651 51.8048 39.4268C51.7049 39.6968 51.6059 39.9668 51.523 40.2405L51.4771 40.3899C51.4654 40.4268 51.4456 40.4619 51.4339 40.4979C51.2539 39.5024 50.5383 38.685 49.5139 38.3781L40.5062 36.1899V31.8359C43.7296 29.9645 45.9071 26.4837 45.9071 22.496V17.9953H46.8072V16.1951H44.2175C43.6109 16.1942 43.0222 15.9896 42.5458 15.614C42.0695 15.2383 41.7332 14.7136 41.5909 14.1239L39.5719 6.94975C39.519 6.76095 39.4058 6.5946 39.2497 6.476C39.0935 6.35739 38.9029 6.29301 38.7069 6.29264C38.3045 6.29264 37.9507 6.55999 37.84 6.94705L35.9839 13.4677C35.7899 14.2469 35.3406 14.9387 34.7076 15.4329C34.0746 15.927 33.2944 16.195 32.4914 16.1942H23.4036V17.9944H24.3037V22.4951C24.3037 26.4828 26.4812 29.9645 29.7046 31.835V36.1827L20.2378 38.3907C19.8605 38.5041 19.5127 38.6988 19.2186 38.9609C18.9246 39.2231 18.6915 39.5465 18.5357 39.9083C18.1878 39.259 18.0048 38.5341 18.0028 37.7975C18.0028 35.3158 20.0218 33.2968 22.5035 33.2968C22.7422 33.2968 22.9712 33.202 23.14 33.0332C23.3088 32.8644 23.4036 32.6354 23.4036 32.3967C23.4036 32.1579 23.3088 31.929 23.14 31.7602C22.9712 31.5914 22.7422 31.4965 22.5035 31.4965H19.8031C18.8102 31.4965 18.0028 30.6891 18.0028 29.6963C18.0028 28.7034 18.8102 27.896 19.8031 27.896H20.7032C20.9419 27.896 21.1709 27.8011 21.3397 27.6323C21.5085 27.4635 21.6033 27.2346 21.6033 26.9958V15.7009C21.6033 8.24955 27.2472 2.14661 34.4528 1.80725C34.8881 1.79645 35.3236 1.79645 35.7589 1.80725C42.9636 2.14751 48.6075 8.24955 48.6075 15.7009V26.9958C48.6075 27.2346 48.7023 27.4635 48.8711 27.6323C49.0399 27.8011 49.2689 27.896 49.5076 27.896H50.4078C51.4006 27.896 52.208 28.7034 52.208 29.6963C52.208 30.6891 51.4006 31.4965 50.4078 31.4965Z"
+                                fill="#959595" />
+                        </svg>
+                        <svg class="absolute top-[20px] right-[10px]" width="16" height="29" viewBox="0 0 16 29"
+                            fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path class="group-hover:fill-[#1BAAAE]"
+                                d="M9.67649 26.7791H15.9775V28.5794H9.67649V26.7791ZM1.57524 3.15049C2.44388 3.15049 3.15049 2.44388 3.15049 1.57524C3.15049 0.706609 2.44388 0 1.57524 0C0.706609 0 0 0.706609 0 1.57524C0 2.44388 0.706609 3.15049 1.57524 3.15049ZM1.57524 1.35021C1.63493 1.35021 1.69216 1.37392 1.73437 1.41612C1.77657 1.45832 1.80028 1.51556 1.80028 1.57524C1.80028 1.82278 1.35021 1.82278 1.35021 1.57524C1.35021 1.51556 1.37392 1.45832 1.41612 1.41612C1.45832 1.37392 1.51556 1.35021 1.57524 1.35021ZM10.5766 3.15049C11.4453 3.15049 12.1519 2.44388 12.1519 1.57524C12.1519 0.706609 11.4453 0 10.5766 0C9.708 0 9.00139 0.706609 9.00139 1.57524C9.00139 2.44388 9.708 3.15049 10.5766 3.15049ZM10.5766 1.35021C10.6363 1.35021 10.6936 1.37392 10.7358 1.41612C10.778 1.45832 10.8017 1.51556 10.8017 1.57524C10.8017 1.82278 10.3516 1.82278 10.3516 1.57524C10.3516 1.51556 10.3753 1.45832 10.4175 1.41612C10.4597 1.37392 10.5169 1.35021 10.5766 1.35021ZM6.07594 9.45146C6.97081 9.45027 7.8287 9.09425 8.46147 8.46147C9.09425 7.8287 9.45026 6.97081 9.45146 6.07594H8.10125C8.10125 7.19211 7.19301 8.10125 6.07594 8.10125C4.95886 8.10125 4.05062 7.19211 4.05062 6.07594H2.70042C2.70161 6.97081 3.05762 7.8287 3.6904 8.46147C4.32317 9.09425 5.18106 9.45027 6.07594 9.45146Z"
+                                fill="#959595" />
+                        </svg>
+                        <svg class="absolute top-0 left-0" width="18" height="21" viewBox="0 0 18 21" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path class="group-hover:fill-[#1BAAAE]"
+                                d="M13.5021 13.5021H15.3024V16.2025H13.5021V13.5021ZM10.8017 11.7018H13.5021V13.5021H10.8017V11.7018ZM13.5021 9.00139H15.3024V11.7018H13.5021V9.00139ZM15.3024 11.7018H18.0028V13.5021H15.3024V11.7018ZM2.70042 4.50069H4.50069V7.20111H2.70042V4.50069ZM0 2.70042H2.70042V4.50069H0V2.70042ZM2.70042 0H4.50069V2.70042H2.70042V0ZM4.50069 2.70042H7.20111V4.50069H4.50069V2.70042ZM11.7018 2.70042H13.5021V4.50069H11.7018V2.70042ZM1.80028 12.6019H3.60055V14.4022H1.80028V12.6019ZM7.20111 18.9029H9.00139V20.7032H7.20111V18.9029Z"
+                                fill="#959595" />
+                        </svg>
+                    </div>
+                    <p class="text-[18px] font-medium group-hover:text-[#1BAAAE]">Hospitality</p>
+                    <div class="w-[171px] h-1  bg-[#E6E6E6] group-hover:bg-[#1BAAAE]"></div>
+                </div>
+                <!-- data -->
+                <div
+                    class="flex justify-between items-center gap-[97px] mt-[38px] mb-[70px] max-md:flex-col max-md:text-center">
+                    <div class="max-w-[565px] w-full">
+                        <h2
+                            class="font-[600] text-[32px] leading-[40px] max-lg:text-[28px] max-md:text-[22px] max-sm:text-[20px]">
+                            Easily test & share a variety of marketing
+                            materials for your
+                            audiences
+                        </h2>
+                        <p class="text-[#27272A] leading-[25px] mt-[20px] max-md:text-[14px] max-sm:text-[12px]">Lorem
+                            ipsum dolor sit
+                            amet, consectetur
+                            adipiscing
+                            elit. Morbi id
+                            placerat turpis. Quisque
+                            consectetur mattis ullamcorper. Integer convallis odio risus, eget elementum velit sodales
+                            at. Aliquam eget lectus nisl. Integer eget sodales elit, et placerat felis. Curabitur et
+                            tincidunt orci, in sollicitudin urna. Nunc at enim libero.</p>
+                        <button
+                            class="font-[500] text-[14px] cursor-pointer border-[1px] border-[#1BAAAE] hover:bg-[transparent] hover:text-[#1BAAAE] active:scale-[0.90] duration-[0.3s] active:bg-[transparent] active:border-[1px] active:text-[#1BAAAE] active:border-[#1BAAAE] text-white bg-[#1BAAAE] px-[29.5px] py-[13.5px] rounded-[110px] mt-[30px] max-md:py-[10px] max-md:px-[12px] ">See
+                            examples</button>
+                    </div>
+                    <div>
+                        <img class="max-md:max-w-[300px]" src="/src/img/png/data-img.png" alt="data-img">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- scale-section -->
+        <section class="bg-[#1D5991] flex flex-col justify-center">
+            <div class="mx-auto text-center pt-[44px] pb-[47px]">
+                <button
+                    class="font-[500] text-[14px] cursor-pointer border-[1px] border-[#fff] hover:bg-[transparent] hover:!text-[#fff] active:scale-[0.90] duration-[0.3s] active:bg-[transparent] active:border-[1px] active:text-[#fff] active:border-[#fff] text-white bg-[#fff] px-[20px] py-[8px] rounded-[110px]  max-md:py-[10px] max-md:px-[12px] !text-[#1D5991] ">Build
+                    to scale</button>
+                <p
+                    class="text-[60px] font-[800] leading-[100%] text-white mt-[12px] max-md:text-[30px] max-sm:text-[22px] ">
+                    1,000,000+
+                </p>
+                <p class="text-[20px] leading-[22px] text-white mt-[16px] max-md:text-[14px] max-sm:text-[12px]">
+                    Pageviews across all links</p>
+            </div>
+        </section>
+        <!-- graphic-features-section -->
+        <section>
+            <div class="max-w-[1280px] w-full mx-auto px-[12px] pt-[70px] pb-[60px]">
+                <div class="flex justify-center">
+                    <button
+                        class="font-[500] text-[14px] cursor-pointer border-[1px] border-[rgba(29,89,145,1)] hover:bg-[transparent] hover:text-[rgba(29,89,145,1)] active:scale-[0.90] duration-[0.3s] active:bg-[transparent] active:border-[1px] active:text-[rgba(29,89,145,1)] active:border-[rgba(29,89,145,1)] text-white bg-[rgba(29,89,145,1)] px-[20px] py-[10px] rounded-[110px] ">Features</button>
+                </div>
+                <h2
+                    class="font-[700] mt-[14px] text-center text-[44px] leading-[50px] max-lg:text-[28px] max-md:text-[22px] max-sm:text-[20px]">
+                    Graphic Features
+                </h2>
+                <p
+                    class="text-[#27272A] text-center mx-auto max-w-[502px] w-full leading-[25px] mt-[8px] max-md:text-[14px] max-sm:text-[12px]">
+                    Lorem ipsum dolor sit amet, elit, sed do eiusmod tempor incididunt ut labore et dolore aliqua. Ut
+                    enim ad minim veniam</p>
+                <div class="grid grid-cols-2 gap-[20px] mt-[50px]">
+                    <div class="grid gap-[20px]">
+                        <img class="max-w-[650px] w-full hover:scale-[0.96] duration-[0.3s] cursor-pointer"
+                            src="/src/img/png/analytics.png" alt="analytics">
+                        <img class="max-w-[592px] w-full hover:scale-[0.96] duration-[0.3s] cursor-pointer "
+                            src="/src/img/png/password-proctect.png" alt="password-proctect">
+                    </div>
+
+                    <div class="grid gap-[20px]">
+                        <img class="max-w-[610px] w-full hover:scale-[0.96] duration-[0.3s] cursor-pointer mt-[24px]"
+                            src="/src/img/png/edit-mode.png " alt="edit-mode">
+
+                        <img class="max-w-[668px] w-full hover:scale-[0.96] duration-[0.3s] cursor-pointer"
+                            src="/src/img/png/qr-codes.png" alt="qr-codes">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- pricing-plan-section -->
+        <section>
+            <div class="max-w-[1280px] w-full mx-auto px-3 mt-[100px] mb-[100px]">
+                <div class="flex justify-center items-center">
+                    <button
+                        class="text-white w-[76px] h-[38px] max-sm:w-[55px] max-sm:h-[25px]   bg-[#1D5991] rounded-[110px] cursor-pointer hover:text-[#1D5991]
+                        hover:bg-[transparent] duration-[0.3s] hover:text-[#1D5991] border-[1px] border-[#1D5991] active:scale-[0.9]">
+                        Plans
+                    </button>
+                </div>
+                <h2 class="text-center font-bold text-[44px] max-md:text-[32px] max-sm:text-[24px] pt-[10px] ">Pricing
+                    Plan</h2>
+                <p class="text-center pt-2">Lorem ipsum dolor sit amet, elit, sed do eiusmod tempor incididunt <br> ut
+                    labore
+                    et
+                    dolore aliqua. Ut enim ad minim veniam</p>
+                <div class="flex justify-center items-center pt-[24px] max-sm:pt-[15px]">
+                    <div
+                        class="max-w-[242px] w-full h-[60px] bg-[#F4F4F5] rounded-[110px] flex justify-center items-center gap-[3px] max-sm:h-[45px]">
+                        <button
+                            class="h-[46px] cursor-pointer  duration-[0.3s] w-[113px] max-sm:w-[95px] max-sm:h-[30px] bg-[#F4F4F5] rounded-[110px] hover:text-white hover:bg-[#1BAAAE] hover:font-semibold ">
+                            Monthly
+                        </button>
+                        <button
+                            class=" h-[46px] cursor-pointer  duration-[0.3s]  w-[112px] max-sm:w-[95px] max-sm:h-[30px]  bg-[#1BAAAE] font-semibold text-white rounded-[110px] hover:text-black hover:bg-[#F4F4F5] hover:font-normal hover:border">
+                            Yearly
+                        </button>
+
+                    </div>
+                </div>
+                <div>
+                    <div
+                        class="grid grid-cols-3 mx-auto justify-center max-lg:grid-cols-2 max-md:grid-cols-1 w-full max-w-[1280px] w-full gap-[20px] max-sm:gap-3 pt-[50px] max-sm:pt-[20px] ">
+                        <div
+                            class="max-w-[423px] mx-auto w-full border border-[#E4E4E7] rounded-[8px] px-5 pt-[41px] pb-[20px] mt-[32px] max-sm:mt-[mt-15px] max-sm:mx-auto">
+                            <div class="max-w-[365px] w-full flex flex-col gap-[17px] ">
+                                <div class="max-w-[365px] w-full flex justify-between gap-2">
+                                    <div>
+                                        <img src="/src/img/svg/tiny-circle.svg" alt="tiny-circle">
+                                        <p class="mt-[11px] font-[700] text-[24px] leading-[100%]">Tiny</p>
+                                    </div>
+                                    <img class="pt-[41px]" src="/src/img/png/5-dollor.png" alt="5-dollor">
+                                </div>
+                                <div class="bg-[rgba(0,0,0,0.1)] w-full h-[1px] flex justify-center items-center ">
+                                </div>
+                                <span class="text-[#71717A]"> Billed $60 per year</span>
+                                <p class="font-medium">Perfect for single professional link.</p>
+                                <ul class="flex flex-col gap-[17px]">
+                                    <li class="text-[#52525B] font-medium flex gap-2">
+                                        <img src="/src/img/svg/check-red.svg" alt="red-check">
+                                        1 active project
+                                    </li>
+                                    <li class="text-[#52525B] font-medium flex gap-2">
+                                        <img src="/src/img/svg/check-red.svg" alt="red-check">
+                                        25 mb file uploads
+                                    </li>
+                                    <li class="text-[#52525B] font-medium flex gap-2">
+                                        <img src="/src/img/svg/check-red.svg" alt="red-check">
+                                        10,000 visitors <span class="text-[14px]">/month</span>
+                                    </li>
+                                    <li class="text-[#52525B] font-medium flex gap-2">
+                                        <img src="/src/img/svg/check-red.svg" alt="red-check">
+                                        Remove Tinny Host banner
+                                    </li>
+                                    <li class="text-[#52525B] font-medium flex gap-2">
+                                        <img src="/src/img/svg/check-red.svg" alt="red-check">
+                                        Built - in analyics
+                                    </li>
+                                </ul>
+                                <button
+                                    class="w-full h-[53px] bg-[#821747] text-white text-[18px] font-[bold] rounded-[120px] mt-[200px] !font-[lufga] cursor-pointer active:scale-[0.9] duration-[0.3s]">Get
+                                    Tiny</button>
+                            </div>
+                        </div>
+                        <div
+                            class="max-w-[423px] mx-auto flex justify-center items-center flex-col w-full border border-[#1BAAAE] rounded-[8px] max-sm:mx-auto ">
+                            <button
+                                class="w-full bg-[#1BAAAE] text-white text-[20px] h-[42px] font-semibold  rounded-tl-[8px] rounded-tr-[8px] mt-[-3px]">Most
+                                popular
+
+                            </button>
+
+                            <div
+                                class="max-w-[365px] w-full flex flex-col justify-center   gap-[17px] px-6 pt-[32px] pb-[20px]">
+                                <div class="max-w-[365px] w-full flex justify-between gap-2">
+                                    <div>
+                                        <img src="/src/img/svg/circle-sky.svg" alt="sky-circle">
+                                        <p class="text-[24px] font-[700] leading-[100%] mt-[10px]">Solo</p>
+                                    </div>
+                                    <img class="pt-[41px]" src="/src/img/png/dollor-13.png" alt="dollor-13">
+                                </div>
+                                <div class="bg-[rgba(0,0,0,0.1)] w-full h-[1px] flex justify-center items-center ">
+                                </div>
+                                <span class="text-[#71717A]"> Billed $156 per year</span>
+                                <p class="font-medium">Great for individuals and small suites.</p>
+                                <ul class="flex flex-col gap-[17px]">
+                                    <li class="text-[#52525B] font-medium flex gap-2">
+                                        <img src="/src/img/svg/sky-tick.svg" alt="blue-tick">
+                                        5 active project
+                                    </li>
+                                    <li class="text-[#52525B] font-medium flex gap-2">
+                                        <img src="/src/img/svg/sky-tick.svg" alt="blue-tick">
+                                        75 mb file uploads
+                                    </li>
+                                    <li class="text-[#52525B] font-medium flex gap-2">
+                                        <img src="/src/img/svg/sky-tick.svg" alt="blue-tick">
+                                        100,000 visitors /month
+                                    </li>
+                                    <li class="text-[#52525B] font-medium flex gap-2">
+                                        <img src="/src/img/svg/sky-tick.svg" alt="blue-tick">
+                                        Remove Tinny Host banner
+                                    </li>
+                                    <li class="text-[#52525B] font-medium flex gap-2">
+                                        <img src="/src/img/svg/sky-tick.svg" alt="blue-tick">
+                                        Custom domains
+                                    </li>
+                                    <li class="text-[#52525B] font-medium flex gap-2">
+                                        <img src="/src/img/svg/sky-tick.svg" alt="blue-tick">
+                                        Built - in analyics
+                                    </li>
+                                    <li class="text-[#52525B] font-medium flex gap-2">
+                                        <img src="/src/img/svg/sky-tick.svg" alt="blue-tick">
+                                        Edit mode
+                                    </li>
+                                    <li class="text-[#52525B] font-medium flex gap-2">
+                                        <img src="/src/img/svg/sky-tick.svg" alt="blue-tick">
+                                        Password protection
+                                    </li>
+                                </ul>
+                                <button
+                                    class="  w-full h-[53px] bg-[#1BAAAE] text-white text-[18px] font-[bold] rounded-[120px] mt-[77px] !font-[lufga] cursor-pointer active:scale-[0.9] duration-[0.3s]">Get
+                                    Solo</button>
+                            </div>
+                        </div>
+                        <div
+                            class="max-w-[423px] mx-auto w-full border border-[#E4E4E7] rounded-[8px] px-5 pt-[41px] pb-[20px] mt-[32px] max-sm:mx-auto">
+                            <div class="max-w-[365px] w-full flex flex-col gap-[17px] ">
+                                <div class="max-w-[365px] w-full flex justify-between gap-2">
+                                    <div>
+                                        <img src="/src/img/svg/circle-yellow.svg" alt="circle-yellow">
+                                        <p class="text-[24px] font-[700] leading-[100%] mt-[10px]">Pro</p>
+                                    </div>
+                                    <img class="pt-[41px]" src="/src/img/png/dollor-31.png" alt="dollor-31">
+                                </div>
+                                <div class="bg-[rgba(0,0,0,0.1)] w-full h-[1px] flex justify-center items-center ">
+                                </div>
+                                <span class="text-[#71717A]">Billed $372 per year</span>
+                                <p class="font-medium">For freelancers, agencies & organizations.</p>
+                                <ul class="flex flex-col gap-[17px]">
+                                    <li class="text-[#52525B] font-medium flex gap-2">
+                                        <img src="/src/img/svg/yellow-tick.svg" alt="yellow-tick">
+                                        12 active project
+                                    </li>
+                                    <li class="text-[#52525B] font-medium flex gap-2">
+                                        <img src="/src/img/svg/yellow-tick.svg" alt="yellow-tick">
+                                        10,000 mb file uploads
+                                    </li>
+                                    <li class="text-[#52525B] font-medium flex gap-2">
+                                        <img src="/src/img/svg/yellow-tick.svg" alt="yellow-tick">
+                                        500,000 visitors <span class="text-[14px]">/month</span>
+                                    </li>
+                                    <li class="text-[#52525B] font-medium flex gap-2">
+                                        <img src="/src/img/svg/yellow-tick.svg" alt="yellow-tick">
+                                        Remove Tinny Host banner
+                                    </li>
+                                    <li class="text-[#52525B] font-medium flex gap-2">
+                                        <img src="/src/img/svg/yellow-tick.svg" alt="yellow-tick">
+                                        Built - in analyics
+                                    </li>
+                                    <li class="text-[#52525B] font-medium flex gap-2">
+                                        <img src="/src/img/svg/yellow-tick.svg" alt="yellow-tick">
+                                        Edit mode
+                                    </li>
+                                    <li class="text-[#52525B] font-medium flex gap-2">
+                                        <img src="/src/img/svg/yellow-tick.svg" alt="yellow-tick">
+                                        Password protection
+                                    </li>
+                                    <li class="text-[#52525B] font-medium flex gap-2">
+                                        <img src="/src/img/svg/yellow-tick.svg" alt="yellow-tick">
+                                        Capture emails
+                                    </li>
+                                    <li class="text-[#52525B] font-medium flex gap-2">
+                                        <img src="/src/img/svg/yellow-tick.svg" alt="yellow-tick">
+                                        Add team members
+                                    </li>
+                                </ul>
+                                <button
+                                    class="w-full h-[53px] bg-[#E0B359] text-white text-[18px] font-[bold] rounded-[120px] mt-[36px] !font-[lufga] cursor-pointer active:scale-[0.9] duration-[0.3s]">Get
+                                    Pro</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- faq's-section -->
+        <section class="bg-[#22ADB114] py-[70px]">
+            <div class="max-w-[1280px] w-full mx-auto px-3">
+                <div class="flex justify-center items-center">
+                    <button
+                        class="text-white w-[76px] h-[38px] max-sm:w-[55px] max-sm:h-[25px]   bg-[#1D5991] rounded-[110px] cursor-pointer hover:text-[#1D5991]
+                        hover:bg-[transparent] duration-[0.3s] hover:text-[#1D5991] border-[1px] border-[#1D5991] active:scale-[0.9]">
+                        FAQ,s
+                    </button>
+                </div>
+                <h2 class="text-center font-bold text-[44px] max-md:text-[32px] max-sm:text-[24px] pt-[10px] ">
+                    Frequently Asked Questions</h2>
+                <p class="text-center pt-2">Lorem ipsum dolor sit amet, elit, sed do eiusmod tempor incididunt <br> ut
+                    labore
+                    et
+                    dolore aliqua. Ut enim ad minim veniam</p>
+                <div class="mt-[50px] h-[518px]">
+                    <div
+                        class="faq-item cursor-pointer  transition-all duration-300  bg-[white] flex justify-between px-[20px] py-[18px] max-w-[757px] w-full mx-auto rounded-[10px] items-center">
+                        <p class="text-[18px] font-[600] leading-[22px] max-md:text-[16px] max-sm:text-[14px]">Lorem
+                            ipsum dolor sit amet, consectetur
+                            adipiscing
+                            elit.</p>
+                        <img class="h-[35px] pl-[12px] faq-icon" src="/src/img/svg/faq-open.svg" alt="faq-open">
+                    </div>
+                    <div
+                        class="faq-content cursor-pointer  transition-all duration-300 overflow-hidden max-h-0 mb-[20px] bg-[#22ADB1] flex justify-between  max-w-[757px] w-full mx-auto rounded-[10px] mt-[20px]">
+                        <div class="pl-[24px] py-[18px]">
+                            <p class="text-white text-[18px] font-[600] leading-[22px]">Lorem ipsum dolor sit amet,
+                                consectetur
+                                adipiscing elit.</p>
+                            <p class="max-w-[636px] text-white text-[14px] leading-[21px] mt-[12px]">
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi id placerat turpis.
+                                Quisque
+                                consectetur mattis ullamcorper. Integer convallis odio risus, eget elementum velit
+                                sodales
+                                at.
+                                Aliquam eget lectus nisl. Integer eget sodales elit, et placerat felis. Curabitur et
+                                tincidunt
+                                orci, in sollicitudin urna. Nunc at enim libero.
+                            </p>
+                        </div>
+                        <img class="h-[35px] pl-[12px] pr-[20px] mt-[14px] faq-icon-close"
+                            src="/src/img/svg/faq-close.svg" alt="faq-close">
+                    </div>
+                    <div
+                        class="faq-item cursor-pointer  transition-all duration-300  bg-[white] flex justify-between px-[20px] py-[18px] max-w-[757px] w-full mx-auto rounded-[10px] items-center">
+                        <p class="text-[18px] font-[600] leading-[22px]  max-md:text-[16px] max-sm:text-[14px]">Lorem
+                            ipsum dolor sit amet, consectetur
+                            adipiscing
+                            elit.</p>
+                        <img class="h-[35px] pl-[12px] faq-icon" src="/src/img/svg/faq-open.svg" alt="faq-open">
+                    </div>
+                    <div
+                        class="faq-content cursor-pointer  transition-all duration-300 overflow-hidden max-h-0 mb-[20px] bg-[#22ADB1] flex justify-between  max-w-[757px] w-full mx-auto rounded-[10px] mt-[20px]">
+                        <div class="pl-[24px] py-[18px]">
+                            <p
+                                class="text-white text-[18px] font-[600] leading-[22px]  max-md:text-[16px] max-sm:text-[14px]">
+                                Lorem ipsum dolor sit amet,
+                                consectetur
+                                adipiscing elit.</p>
+                            <p class="max-w-[636px] text-white text-[14px] leading-[21px] mt-[12px]">
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi id placerat turpis.
+                                Quisque
+                                consectetur mattis ullamcorper. Integer convallis odio risus, eget elementum velit
+                                sodales
+                                at.
+                                Aliquam eget lectus nisl. Integer eget sodales elit, et placerat felis. Curabitur et
+                                tincidunt
+                                orci, in sollicitudin urna. Nunc at enim libero.
+                            </p>
+                        </div>
+                        <img class="h-[35px] pl-[12px] pr-[20px] mt-[14px] faq-icon-close"
+                            src="/src/img/svg/faq-close.svg" alt="faq-close">
+                    </div>
+                    <div
+                        class="faq-item cursor-pointer  transition-all duration-300  bg-[white] flex justify-between px-[20px] py-[18px] max-w-[757px] w-full mx-auto rounded-[10px] items-center">
+                        <p class="text-[18px] font-[600] leading-[22px]  max-md:text-[16px] max-sm:text-[14px]">Lorem
+                            ipsum dolor sit amet, consectetur
+                            adipiscing
+                            elit.</p>
+                        <img class="h-[35px] pl-[12px] faq-icon" src="/src/img/svg/faq-open.svg" alt="faq-open">
+                    </div>
+                    <div
+                        class="faq-content cursor-pointer  transition-all duration-300 overflow-hidden max-h-0 mb-[20px] bg-[#22ADB1] flex justify-between  max-w-[757px] w-full mx-auto rounded-[10px] mt-[20px]">
+                        <div class="pl-[24px] py-[18px]">
+                            <p class="text-white text-[18px] font-[600] leading-[22px]">Lorem ipsum dolor sit amet,
+                                consectetur
+                                adipiscing elit.</p>
+                            <p class="max-w-[636px] text-white text-[14px] leading-[21px] mt-[12px]">
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi id placerat turpis.
+                                Quisque
+                                consectetur mattis ullamcorper. Integer convallis odio risus, eget elementum velit
+                                sodales
+                                at.
+                                Aliquam eget lectus nisl. Integer eget sodales elit, et placerat felis. Curabitur et
+                                tincidunt
+                                orci, in sollicitudin urna. Nunc at enim libero.
+                            </p>
+                        </div>
+                        <img class="h-[35px] pl-[12px] pr-[20px] mt-[14px] faq-icon-close"
+                            src="/src/img/svg/faq-close.svg" alt="faq-close">
+                    </div>
+                    <div
+                        class="faq-item cursor-pointer  transition-all duration-300  bg-[white] flex justify-between px-[20px] py-[18px] max-w-[757px] w-full mx-auto rounded-[10px] items-center">
+                        <p class="text-[18px] font-[600] leading-[22px]  max-md:text-[16px] max-sm:text-[14px]">Lorem
+                            ipsum dolor sit amet, consectetur
+                            adipiscing
+                            elit.</p>
+                        <img class="h-[35px] pl-[12px] faq-icon" src="/src/img/svg/faq-open.svg" alt="faq-open">
+                    </div>
+                    <div
+                        class="faq-content cursor-pointer  transition-all duration-300 overflow-hidden max-h-0 mb-[20px] bg-[#22ADB1] flex justify-between  max-w-[757px] w-full mx-auto rounded-[10px] mt-[20px]">
+                        <div class="pl-[24px] py-[18px]">
+                            <p class="text-white text-[18px] font-[600] leading-[22px]">Lorem ipsum dolor sit amet,
+                                consectetur
+                                adipiscing elit.</p>
+                            <p class="max-w-[636px] text-white text-[14px] leading-[21px] mt-[12px]">
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi id placerat turpis.
+                                Quisque
+                                consectetur mattis ullamcorper. Integer convallis odio risus, eget elementum velit
+                                sodales
+                                at.
+                                Aliquam eget lectus nisl. Integer eget sodales elit, et placerat felis. Curabitur et
+                                tincidunt
+                                orci, in sollicitudin urna. Nunc at enim libero.
+                            </p>
+                        </div>
+                        <img class="h-[35px] pl-[12px] pr-[20px] mt-[14px] faq-icon-close"
+                            src="/src/img/svg/faq-close.svg" alt="faq-close">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- main-end -->
+    <!-- footer-start -->
+    <footer>
+        <div class="bg-[#22ADB1]">
+            <div class="max-w-[1280px] w-full mx-auto px-3">
+                <div class=" p-[80px]  max-md:p-[40px] max-sm:p-[25px] max-lg:flex-col flex justify-between gap-5">
+                    <div class=" max-lg:flex max-lg:justify-center max-lg:items-center">
+                        <h2
+                            class="max-w-[650px]  max-md:leading-[30px] max-md:text-[32px]  w-full text-[70px] text-[#F9F9F9] leading-[80px] font-bold max-lg:text-center">
+                            Publish to the web
+                            in seconds</h2>
+                    </div>
+                    <div class="flex flex-col max-lg:justify-center max-lg:items-center gap-[19px]">
+                        <p
+                            class="text-[18px] max-sm:text-[14px] font-medium text-white max-w-[520px] w-full max-lg:text-center">
+                            Lorem
+                            ipsum dolor sit amet,
+                            adipiscing elit. Sed felis
+                            lorem,
+                            facilisis nec
+                            dictum eget, luctus odio. Sed felis lorem, dolor sit amet, adipiscing elit sit amet.</p>
+                        <div class="flex justify-center w-[ 487px] max-md:flex-col  w-full  gap-3">
+                            <div class="relative max-w-[315px] w-full flex items-center max-md:mx-auto ">
+                                <input
+                                    class="w-[315px] h-[49px] outline-none bg-white rounded-[100px] pl-5 placeholder:text-[#52525B] max-sm:pl-1  "
+                                    placeholder="Enter your work email" type="email">
+                                <button
+                                    class="bg-[#1D5991] text-white w-[96px] max-sm:w-[70px] h-[39px] text-[14px] font-bold rounded-[100px]  absolute right-2 max-sm:right-[2px] hover:bg-[transparent] duration-300 cursor-pointer hover:text-[#1D5991]
+                                  hover:border-[1px] border-[#1D5991] active:scale-[0.9] active:bg-transparent active:text-[#1D5991] active:border-[#1D5991] active:border-[1px]  ">Submit</button>
+                            </div>
+                            <div class="max-md:mx-auto">
+                                <button
+                                    class="bg-[#FFFFFF] h-[49px] w-[159px] rounded-[120px] text-[#22ADB1] font-bold max-sm:w-[135px] max-sm:w-[34px] hover:bg-[transparent] duration-300 cursor-pointer hover:text-[white] border-[1px] hover:border-[white]
+                                  hover:border-[1px] border-[#fff] active:scale-[0.9] active:bg-transparent active:text-[#fff] active:border-[#22ADB1] active:border-[1px] ">Upload
+                                    for
+                                    free</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="bg-[#111111] text-white">
+            <div class="max-w-[1280px] w-full mx-auto px-3 pt-6 pb-5">
+                <!-- Top Row -->
+                <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+
+                    <!-- Left: Navigation -->
+                    <div class="flex flex-wrap justify-center md:justify-start gap-6 text-sm text-gray-300">
+                        <a href="#" class="hover:text-[#22ADB1] text-[14px] font-medium transition">Home</a>
+                        <a href="#" class="hover:text-[#22ADB1] text-[14px] font-medium transition">About Us</a>
+                        <a href="#" class="hover:text-[#22ADB1] text-[14px] font-medium transition">Blog</a>
+                        <a href="#" class="hover:text-[#22ADB1] text-[14px] font-medium transition">FAQs</a>
+                        <a href="#" class="hover:text-[#22ADB1] text-[14px] font-medium transition">Contact Us</a>
+                    </div>
+
+                    <!-- Right: Social Icons -->
+                    <div class="flex items-center gap-4">
+                        <a href="#"
+                            class="w-9 h-9 flex items-center justify-center rounded-full border border-gray-400 hover:border-white transition">
+                            <img src="https://cdn-icons-png.flaticon.com/512/1384/1384031.png" alt="Instagram"
+                                class="w-4 h-4 invert">
+                        </a>
+                        <a href="#"
+                            class="w-9 h-9 flex items-center justify-center rounded-full border border-gray-400 hover:border-white transition">
+                            <img src="https://cdn-icons-png.flaticon.com/512/1384/1384005.png" alt="Facebook"
+                                class="w-4 h-4 invert">
+                        </a>
+                    </div>
+
+                </div>
+
+                <!-- Divider Line -->
+                <div class="border-t border-[rgba(255,255,255,0.14)] my-6"></div>
+
+                <!-- Bottom Row -->
+                <div
+                    class="text-[14px] flex flex-col md:flex-row justify-between items-center text-white text-sm gap-3">
+                    <p>Copyright © 2023 All Rights Reserved</p>
+                    <div class="flex items-center gap-4">
+                        <a href="#" class="hover:text-gray-400 transition text-[14px] font-medium ">Privacy Policy</a>
+                        <div>
+                            <div class="w-1 h-1 bg-gray-600 rounded-[50px]"></div>
+                        </div>
+                        <a href="#" class="hover:text-gray-400 transition  text-[14px] font-medium ">Terms &
+                            Conditions</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </footer>
+    <!-- footer-end -->
+    <script src="/src/js/index.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script>
+        const btn = document.getElementById("menu-btn")
+        btn.addEventListener("click", () => {
+            slider.style.left = "0%"
+            document.body.style.overflow = "hidden"
+        })
+        const close = document.getElementById("cross")
+        close.addEventListener("click", () => {
+            slider.style.left = "-150%"
+            document.body.style.overflow = "auto"
+        })
+        const fileInput = document.getElementById("file-upload");
+        const fileName = document.getElementById("file-name");
+
+        fileInput.addEventListener("change", () => {
+            fileName.textContent = fileInput.files.length
+                ? fileInput.files[0].name
+                : "No file chosen";
+        });
+        var swiper = new Swiper(".mySwiper", {
+            spaceBetween: 30,
+            loop: true,
+
+            breakpoints: {
+                320: {
+                    slidesPerView: 1,
+                    centeredSlides: true,
+                    spaceBetween: 20,
+                },
+                640: {
+                    slidesPerView: 2,
+                    spaceBetween: 20,
+                },
+                768: {
+                    slidesPerView: 3,
+                    spaceBetween: 40,
+                },
+                1024: {
+                    slidesPerView: 4,
+                    spaceBetween: 50,
+                },
+
+
+            },
+
+            autoplay: {
+                delay: 2500,
+                disableOnInteraction: false,
+            },
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+            },
+            navigation: {
+                nextEl: ".swiper-button-next",
+                prevEl: ".swiper-button-prev",
+            },
+
+            effect: 'slide',
+            grabCursor: true,
+        });
+
+        const faqItems = document.querySelectorAll(".faq-item");
+        const faqContents = document.querySelectorAll(".faq-content");
+        const faqIcons = document.querySelectorAll(".faq-icon");
+
+        faqItems.forEach((item, index) => {
+            item.addEventListener("click", () => {
+                const content = faqContents[index];
+                const icon = faqIcons[index];
+                const isOpen = content.classList.contains("max-h-[158px]");
+
+                if (isOpen) {
+                    content.classList.remove("max-h-[158px]");
+                    content.classList.add("max-h-0");
+                    icon.src = "/src/img/svg/faq-open.svg";
+                } else {
+
+                    content.classList.remove("max-h-0");
+                    content.classList.add("max-h-[158px]");
+                    icon.src = "/src/img/svg/faq-close.svg";
+                }
+            });
+        });
+
+    </script>
+</body>
+
+</html>
